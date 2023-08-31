@@ -1,0 +1,53 @@
+# Project Tooling / Platform Support
+This gdextension project supports linux and windows. The linux development environment is set up to use VSCode, and the Windows development environment is set up to use Visual Studio 2022 Community Edition.
+
+## Install Dependencies
+To ensure everything works as it should for the project setup/configuration/build, you'll want to install the following deps. If you're working on windows using something like [chocolatey](https://chocolatey.org/install) to install all dependencies is probably easiest. On linux these should all be available in the default package manager.
+1. gcc
+1. gdb
+1. lldb
+1. clang
+1. cmake
+1. ninja
+    * might be called `ninjabuild` or `ninja-build` on certain distros/platforms
+1. llvm
+1. python
+1. scons
+    * If scons isn't available as a standalone package, install it with pip once you have the python package installed: `pip install scons`
+
+## Linux Setup
+1. Install [VSCode](https://code.visualstudio.com/)
+    * [VSCodium](https://vscodium.com/) _should_ also work, but I haven't personally tested it.
+1. Clone this repo and open it as a folder in VSCode.
+1. [This](https://github.com/vorlac/godot-roguelite/blob/main/.vscode/extensions.json) config file in the `.vscode/` directory should prompt VSCode to ask you to install recommended workspace packages when you open the folder. Not all are required, but you will need the C++ extension, CMake tools extension. The clang-format and output-colorizer extensions are highly recommended (for clang-format autoformatting support and colored cmake build output respectively to spot errors easier).
+1. Once the required extensions are installed, hit `Ctrl + Shift + P` and type in "CMake" to view all cmake options. For your first want to select the "CMake: configure" option or "CMake: delete cache and configure" if it's available to invoke the CMakeLists.txt build script.
+
+## Windows Setup
+1. Install Visual Studio 2022 Community Edition with the following installer options. If you already have VS2022 installed but are missing some of these IDE features/options, you can modify the installation using the program "Visual Studio Installer" to add any features/extensions that are missing from this list:
+    1. MSVC C++ toolset
+    1. CMake tools add-on
+    2. Clang tools add-on
+2. Clone this repo and open it from VS2022 *AS A FOLDER*. This project is set up to use cmake with VS2022 rather than vcxproj/sln based projects.
+3. Go to "Project"->"Configure <projectname>" or "Project"->"Delete cache and reconfigure" if that option exists to invoke the CMake configuration process.
+
+## CMake Configuration (both platforms)
+Once configuration begins, the cmake script will:
+    1. Initialize and update all submodules: extern/godot-engine, extern/godot-cpp, and extern/vcpkg
+    1. Configure the vcpkg package manager (only if it isn't already configured)
+    1. Build the godot engine in a configuration with good debugger support (debug symbols, no LTO, etc)
+        * Note: this build only happens once. The script will only invoke the build if it can't find the debug build of the engine in the godot-engine submodule. 
+    1. Build all 3rd party libraries/deps using vcpkg (it will download sources, cache intermediates, and build static libraries)
+    1. Configure the engine's sources as a library for better code browsing and intellisense in VSCode.
+        * Note: the godot engine library does not get built, it's added using CMake's `EXCLUDE_FROM_ALL` option so it only gathers header/source files in the lib and exports those so the IDE knows about them: ```add_library(godot_engine EXCLUDE_FROM_ALL ${godot_engine_sources})```
+    1. Builds the gdextension project along with the godot-cpp sources
+    1. Statically links all dependencies into the gdextension binary.
+    1. Outputs the gdextension library in the project/bin folder (where godot expects to find it by default).
+
+# Debugging
+Both VSCode and VS2022 project configurations have 2 included debugger launch commands. One will launch the project from the editor, the other will launch the project standalone. 
+* VSCode: [.vscode/launch.json](https://github.com/vorlac/godot-roguelite/blob/main/.vscode/launch.json)
+* VS2022: [.vs/launch.vs.json](https://github.com/vorlac/godot-roguelite/blob/main/.vs/launch.vs.json)
+
+You can easily alter the command being invoked from either of those files.
+
+The project is set up so the debugger will launch the gdextension code along with the debug build of the engine so you can debug your code as well as any all code within the godot engine/editor.
