@@ -51,3 +51,21 @@ Both VSCode and VS2022 project configurations have 2 included debugger launch co
 You can easily alter the command being invoked from either of those files.
 
 The project is set up so the debugger will launch the gdextension code along with the debug build of the engine so you can debug your code as well as any all code within the godot engine/editor.
+
+# Adding 3rd party libraries/deps:
+* all deps are managed by the vcpkg package manager using this file: [vcpkg.json](https://github.com/vorlac/godot-roguelite/blob/main/vcpkg.json)
+* vcpkg supports thousands of C++ libraries, you can browse them [here](https://vcpkg.link/browse/all)
+
+### Adding a new dependency
+1. Add the package name to the list in the vcpkg.json file.
+2. When you save that file, both VSCode and VS2022 should automatically invoke a configuration of the project.
+    * Towards the end of the configuration step, you should see vcpkg output some basic instructions on how to add the dependency to the CMakeLists.txt file.
+    ![image](https://github.com/vorlac/godot-roguelite/assets/92295044/4ab76a98-af63-49f3-be32-d759a9d1c059)
+    When you see the output for the library you just added, just copy those same lines into the CMakeLists.txt file for package discovery around [here](https://github.com/vorlac/godot-roguelite/blob/eb2c8edf247c8ad7082933c1427f8559f47cfbcd/CMakeLists.txt#L172) and library linkage [here](https://github.com/vorlac/godot-roguelite/blob/eb2c8edf247c8ad7082933c1427f8559f47cfbcd/CMakeLists.txt#L301)
+
+### CMake presets
+* You can add new compiler options or build configurations so your editor/IDE will present you with additional options by modifying the [CMakePresets.json](https://github.com/vorlac/godot-roguelite/blob/main/CMakePresets.json) file.
+    * You can change the generator (currently uses Ninja) to something like Unix Makefiles, Ninja MultiConfiguration, or Visual Studio project file.
+    * You can add customized code build options (verbose mode, clean & build, etc) by filling in the "buildConfigurations" section.
+All details about CMakePreset.json can be found in the CMake docs [here](https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html)
+
