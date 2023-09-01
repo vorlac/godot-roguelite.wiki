@@ -32,7 +32,7 @@ To ensure everything works as it should for the project setup/configuration/buil
 3. Go to "Project"->"Configure <projectname>" or "Project"->"Delete cache and reconfigure" if that option exists to invoke the CMake configuration process.
 
 ## CMake Configuration
-Once configuration begins, the cmake script will:
+Once configuration begins, the [cmake script](https://github.com/vorlac/godot-roguelite/blob/main/CMakeLists.txt) will:
 
 1. Initialize and update all submodules: extern/godot-engine, extern/godot-cpp, and extern/vcpkg
 1. Configure the vcpkg package manager (only if it isn't already configured)
