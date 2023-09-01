@@ -20,7 +20,7 @@ To ensure everything works as it should for the project setup/configuration/buil
     * [VSCodium](https://vscodium.com/) _should_ also work, but I haven't personally tested it.
 1. Clone this repo and open it as a folder in VSCode.
 1. [This](https://github.com/vorlac/godot-roguelite/blob/main/.vscode/extensions.json) config file in the `.vscode/` directory should prompt VSCode to ask you to install recommended workspace packages when you open the folder. Not all are required, but you will need the C++ extension, CMake tools extension. The clang-format and output-colorizer extensions are highly recommended (for clang-format autoformatting support and colored cmake build output respectively to spot errors easier).
-1. Once the required extensions are installed, hit `Ctrl + Shift + P` and type in "CMake" to view all cmake options. For your first want to select the "CMake: configure" option or "CMake: delete cache and configure" if it's available to invoke the CMakeLists.txt build script.
+1. Once the required extensions are installed, hit `Ctrl + Shift + P` and type in "CMake" to view all cmake options. For your first want to select the "CMake: configure" option or "CMake: delete cache and configure" if it's available to invoke the CMakeLists.txt build script. This should invoke the CMake configuration of the project. See [CMake Configuration](https://github.com/vorlac/godot-roguelite/wiki#cmake-configuration) below for an overview of the configuration process and environment setup.
 
 ## Windows Setup
 1. Install Visual Studio 2022 Community Edition with the following installer options. If you already have VS2022 installed but are missing some of these IDE features/options, you can modify the installation using the program "Visual Studio Installer" to add any features/extensions that are missing from this list:
@@ -30,7 +30,7 @@ To ensure everything works as it should for the project setup/configuration/buil
 2. Clone this repo and open it from VS2022 *AS A FOLDER*. This project is set up to use cmake with VS2022 rather than vcxproj/sln based projects.
 3. Go to "Project"->"Configure <projectname>" or "Project"->"Delete cache and reconfigure" if that option exists to invoke the CMake configuration process.
 
-## CMake Configuration (both platforms)
+## CMake Configuration
 Once configuration begins, the cmake script will:
     1. Initialize and update all submodules: extern/godot-engine, extern/godot-cpp, and extern/vcpkg
     1. Configure the vcpkg package manager (only if it isn't already configured)
