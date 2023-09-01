@@ -3,17 +3,17 @@ This gdextension project supports linux and windows. The linux development envir
 
 ## Install Dependencies
 To ensure everything works as it should for the project setup/configuration/build, you'll want to install the following deps. If you're working on windows using something like [chocolatey](https://chocolatey.org/install) to install all dependencies is probably easiest. On linux these should all be available in the default package manager.
-1. gcc
-1. gdb
-1. lldb
-1. llvm
-1. clang
+1. `gcc`
+1. `gdb`
+1. `lldb`
+1. `llvm`
+1. `clang`
     * Note: if you want to use clang-format to autoformat your C++ code automatically, the existing [.clang-format](https://github.com/vorlac/godot-roguelite/blob/main/.clang-format) config file requires clang-format >= v16.0. If the latest version you're able to install is <= v16.0, you will need to comment out [this line](https://github.com/vorlac/godot-roguelite/blob/eb2c8edf247c8ad7082933c1427f8559f47cfbcd/.clang-format#L26C9-L26C9) for the .clang-format config to be compatible with clang-format versions older than 16.0
-1. cmake
-1. ninja
+1. `cmake`
+1. `ninja`
     * might be called `ninjabuild` or `ninja-build` on certain distros/platforms
-1. python
-1. scons
+1. `python`
+1. `scons`
     * If scons isn't available as a standalone package, install it with pip once you have the python package installed: `pip install scons`
 
 ## Linux Setup
