@@ -32,16 +32,18 @@ To ensure everything works as it should for the project setup/configuration/buil
 
 ## CMake Configuration
 Once configuration begins, the cmake script will:
-    1. Initialize and update all submodules: extern/godot-engine, extern/godot-cpp, and extern/vcpkg
-    1. Configure the vcpkg package manager (only if it isn't already configured)
-    1. Build the godot engine in a configuration with good debugger support (debug symbols, no LTO, etc)
-        * Note: this build only happens once. The script will only invoke the build if it can't find the debug build of the engine in the godot-engine submodule. 
-    1. Build all 3rd party libraries/deps using vcpkg (it will download sources, cache intermediates, and build static libraries)
-    1. Configure the engine's sources as a library for better code browsing and intellisense in VSCode.
-        * Note: the godot engine library does not get built, it's added using CMake's `EXCLUDE_FROM_ALL` option so it only gathers header/source files in the lib and exports those so the IDE knows about them: ```add_library(godot_engine EXCLUDE_FROM_ALL ${godot_engine_sources})```
-    1. Builds the gdextension project along with the godot-cpp sources
-    1. Statically links all dependencies into the gdextension binary.
-    1. Outputs the gdextension library in the project/bin folder (where godot expects to find it by default).
+
+1. Initialize and update all submodules: extern/godot-engine, extern/godot-cpp, and extern/vcpkg
+1. Configure the vcpkg package manager (only if it isn't already configured)
+1. Build the godot engine in a configuration with good debugger support (debug symbols, no LTO, etc)
+    * Note: this build only happens once. The script will only invoke the build if it can't find the debug build of the engine in the godot-engine submodule. 
+1. Build all 3rd party libraries/deps using vcpkg (it will download sources, cache intermediates, and build static libraries)
+1. Configure the engine's sources as a library for better code browsing and intellisense in VSCode.
+    * Note: the godot engine library does not get built, it's added using CMake's `EXCLUDE_FROM_ALL` option so it only gathers header/source files in the lib and exports those so the IDE knows about them: ```add_library(godot_engine EXCLUDE_FROM_ALL ${godot_engine_sources})```
+1. Builds the gdextension project along with the godot-cpp sources
+1. Statically links all dependencies into the gdextension binary.
+1. Outputs the gdextension library in the project/bin folder (where godot expects to find it by default).
+
 
 # Debugging
 Both VSCode and VS2022 project configurations have 2 included debugger launch commands. One will launch the project from the editor, the other will launch the project standalone. 
