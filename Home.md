@@ -76,3 +76,6 @@ All details about CMakePreset.json can be found in the CMake docs [here](https:/
 # First Time Startup - **READ ME! DON'T SKIP**
 * One slightly annoying requirement that I haven't figured out how to get around yet is that the project must be opened in the editor once before it's able to be launched as a standalone project without running the full editor. This seems to be because the editor will process and package the resource files into cached/compact template files that are probably more efficient to load from disk. 
     * This just means the first time you launch the debugger on any platform, you have to invoke the `gdextension (editor)` launch configuration at least once. After it starts up, you can just close the editor and switch over to the `gdextension (console)` launch configuration and the project should load fine.
+
+# Additional Notes
+If you're using the vscode project on linux and prefer using clang++ over gcc, it's probably worth changing [this](https://github.com/vorlac/godot-roguelite/blob/cbd989e4a2471afb3792621ad57f6ef5247e7070/.vscode/c_cpp_properties.json#L7) line in the vscode cpp properties config file to `"intelliSenseMode": "linux-clang-x64"` so intellisense is consistent with the compiler used and should end up working better.
