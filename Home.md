@@ -64,6 +64,7 @@ The project is set up so the debugger will launch the gdextension code along wit
 2. When you save that file, both VSCode and VS2022 should automatically invoke a configuration of the project.
     * Towards the end of the configuration step, you should see vcpkg output some basic instructions on how to add the dependency to the CMakeLists.txt file.
     ![image](https://github.com/vorlac/godot-roguelite/assets/92295044/4ab76a98-af63-49f3-be32-d759a9d1c059)
+    
     When you see the output for the library you just added, just copy those same lines into the CMakeLists.txt file for package discovery around [here](https://github.com/vorlac/godot-roguelite/blob/eb2c8edf247c8ad7082933c1427f8559f47cfbcd/CMakeLists.txt#L172) and library linkage [here](https://github.com/vorlac/godot-roguelite/blob/eb2c8edf247c8ad7082933c1427f8559f47cfbcd/CMakeLists.txt#L301)
 
 ### CMake presets
