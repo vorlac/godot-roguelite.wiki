@@ -73,3 +73,6 @@ The project is set up so the debugger will launch the gdextension code along wit
     * You can add customized code build options (verbose mode, clean & build, etc) by filling in the "buildConfigurations" section.
 All details about CMakePreset.json can be found in the CMake docs [here](https://cmake.org/cmake/help/latest/manual/cmake-presets.7.html)
 
+# First Time Startup - **READ ME! DON'T SKIP**
+* One slightly annoying requirement that I haven't figured out how to get around yet is that the project must be opened in the editor once before it's able to be launched as a standalone project without running the full editor. This seems to be because the editor will process and package the resource files into cached/compact template files that are probably more efficient to load from disk. 
+    * This just means the first time you launch the debugger on any platform, you have to invoke the `gdextension (editor)` launch configuration at least once. After it starts up, you can just close the editor and switch over to the `gdextension (console)` launch configuration and the project should load fine.
