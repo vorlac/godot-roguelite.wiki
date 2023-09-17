@@ -2,7 +2,7 @@
 This gdextension project supports linux and windows. The linux development environment is set up to use VSCode, and the Windows development environment is set up to use Visual Studio 2022 Community Edition.
 
 ## Install Dependencies
-To ensure everything works as it should for the project setup/configuration/build, you'll want to install the following deps. If you're working on windows using something like [chocolatey](https://chocolatey.org/install) to install all dependencies is probably easiest. On linux these should all be available in the default package manager.
+To ensure everything works as it should for the project setup/configuration/build, you'll want to install the following deps. If you're working on windows using something like [chocolatey](https://docs.chocolatey.org/en-us/choco/setup#installing-chocolatey-cli) to install all dependencies is probably easiest. On linux these should all be available in the default package manager.
 1. `gcc`
 1. `gdb`
 1. `lldb`
