@@ -1,7 +1,7 @@
 # Dependencies setup on Windows 10:
 
 Notes based on:
-https://github.com/vorlac/godot-roguelite/wiki
+https://github.com/vorlac/godot-roguelite/wiki/#install-dependencies
 
 ## godot-roguelite software dependencies:
 
