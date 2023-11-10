@@ -2,11 +2,11 @@
 This gdextension project supports linux and windows. The linux development environment is set up to use VSCode, and the Windows development environment is set up to use Visual Studio 2022 Community Edition.
 
 # More in-depth key topics:
+[How to install all of the required dependencies](https://github.com/vorlac/godot-roguelite/wiki/How-to-install-every-dependency)
+
 [(Visual Studio Community) Building the gdextension](https://github.com/vorlac/godot-roguelite/wiki/Building)
 
 [(Visual Studio Community) Running and debugging](https://github.com/vorlac/godot-roguelite/wiki/Debugging-on-Visual-Studio-Community)
-
-[How to install all of the required dependencies]()
 
 [CMake system layout/setup](https://github.com/vorlac/godot-roguelite/wiki/CMake)
 
