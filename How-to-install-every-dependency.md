@@ -11,15 +11,15 @@ https://docs.chocolatey.org/en-us/choco/setup#install-with-cmd.exe
 - Then run in cmd: `choco install chocolateygui`
 - Open Chocolatey GUI from Windows search bar.
 - In the chocolatey section, search:
-    - MinGW-w64, install first result also autoinstalls GCC, C compiler: https://gcc.gnu.org/, **gcc --version** (unrequired but noteworthy) also autoinstalls G++, C++ compiler **g++ --version** also autoinstalls GDB, GNU Debugger https://www.sourceware.org/gdb/ **gdb**
-    - LLVM, install first result, it's a compiler: https://llvm.org/ **llvm-objdump --version** also autoinstalls LLDB, debugger https://lldb.llvm.org/
-also autoinstalls CLANG https://clang.llvm.org/ **clang --version**
-    - Ninja, install first result, it's a build system. **ninja --version**
-    - CMake, install first result, build system generator. **cmake --version**
-        - Then run in cmd: set PATH="C:\Program Files\CMake\bin";%PATH%
+    - MinGW-w64, install first result also autoinstalls GCC, C compiler: https://gcc.gnu.org/, `gcc --version` (unrequired but noteworthy) also autoinstalls G++, C++ compiler **g++ --version** also autoinstalls GDB, GNU Debugger https://www.sourceware.org/gdb/ `gdb`
+    - LLVM, install first result, it's a compiler: https://llvm.org/ `llvm-objdump --version` also autoinstalls LLDB, debugger https://lldb.llvm.org/
+also autoinstalls CLANG https://clang.llvm.org/ `clang --version`
+    - Ninja, install first result, it's a build system. `ninja --version`
+    - CMake, install first result, build system generator. `cmake --version`
+        - Then set cmake's environment variable through cmd: `set PATH="C:\Program Files\CMake\bin";%PATH%`
 
-- Download Python from here: https://www.python.org/downloads/ (make sure you check the pip and environment variable toggles) **python --version**
-- Run in cmd: pip install scons **scons --version**
+- Download Python from here: https://www.python.org/downloads/ (make sure you check the pip and environment variable toggles) `python --version`
+- Run in cmd: pip install scons `scons --version`
 
 ## godot-roguelite visual studio community addon dependencies
 
