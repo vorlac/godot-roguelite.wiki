@@ -6,7 +6,7 @@ This gdextension project supports linux and windows. The linux development envir
 
 [(Visual Studio Community) Running and debugging](https://github.com/vorlac/godot-roguelite/wiki/Debugging-on-Visual-Studio-Community)
 
-[Installing required dependencies]()
+[How to install all of the required dependencies]()
 
 [CMake system layout/setup](https://github.com/vorlac/godot-roguelite/wiki/CMake)
 
