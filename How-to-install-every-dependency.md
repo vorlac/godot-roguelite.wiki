@@ -19,7 +19,7 @@ also autoinstalls CLANG https://clang.llvm.org/ `clang --version`
         - Then set cmake's environment variable through cmd: `set PATH="C:\Program Files\CMake\bin";%PATH%`
 
 - Download Python from here: https://www.python.org/downloads/ (make sure you check the pip and environment variable toggles) `python --version`
-- Run in cmd: pip install scons `scons --version`
+- Run in cmd: `pip install scons` `scons --version`
 
 ## godot-roguelite visual studio community addon dependencies
 
