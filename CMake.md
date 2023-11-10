@@ -1,0 +1,16 @@
+Notes based on:
+https://github.com/vorlac/godot-roguelite/wiki#cmake-configuration
+
+godot-roguelite project has heavy use of CMake for:
+- Submodule initializations: `extern/godot-engine`, `extern/godot-cpp`, and `extern/vcpkg`
+- Configuring vcpkg for quick use of 3rd dependencies for CMake.
+- Building the godot engine for better debugging. Better VS intellisense.
+- Build 3rd party libraries necessary for the gdextension.
+- Enforce static linking if possible.
+- Building the gdextension.
+
+The key part of the whole CMake system is a script called `CMakeLists.txt` in godot-roguelite's root folder.
+
+This script (includes various other `.cmake` scripts for specific functions) configures our gdextension .dll build that will be constructed when running Build (CNTRL+B) from Visual Studio Community.
+
+**CMake tools add-on** for Visual Studio Community is required for this to work, and the .vs (visual studio project) needs to also be in the same root folder as `CMakeLists.txt`

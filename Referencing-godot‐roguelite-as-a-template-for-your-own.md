@@ -1,0 +1,28 @@
+You may want to reference and or use all/some of the setups included in the godot-roguelite project for your own project.
+
+There are two approaches for this:
+# "Use this template" button on the godot-roguelite github repository approach
+![Pasted image 20231102172601](https://github.com/Mangonels/godot-roguelite/assets/24245302/75fecad7-be71-428d-9e02-cab39ed00d60)
+
+# Manually copy each component into your own project approach (recommended)
+   
+First check out the [root folder setup](https://github.com/Mangonels/godot-roguelite/wiki/Root-folder-setup-and-key-files) first since it contains the most essential distribution of elements for the godot-roguelite gdextension project approach.
+
+**In the root folder:**
+
+Copy the godot-roguelite root folder setup by generating each directory in a local git repository and copying each file in the godot-roguelite root folder to your own root folder.
+
+It is recommended that you get to understand a bare minimum on what each file is doing and how it actually works, and also what each directory is for.
+
+Open CMakeLists.txt and change "roguelite" in line 3 to your own project's name:
+	set(GDEXTENSION_LIB_NAME roguelite)
+
+Open `vcpkg.json` and change the name entry to your own project's name. Make sure it's lowercase alphanumeric + hyphens and not reserved.
+
+Run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
+Or you'll get errors when CMake reaches the first lines of `vcpkg-init.cmake`. CMake doesn't create this submodule and expects you to add it manually.
+
+Run: `git submodule add -b 4.1 https://github.com/godotengine/godot-cpp extern/godot-cpp`
+and: `git submodule add -b 4.1 https://github.com/godotengine/godot extern/godot-engine`
+Or you'll get errors when CMake reaches the submodule segments of `godot-dev-configuration.cmake`. CMake doesn't create this submodule and expects you to add it manually.
+Note you can change the version for each repo.

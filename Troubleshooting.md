@@ -1,0 +1,15 @@
+## header files can't be reached (includes red underline):
+
+	Project > Delete Cache and Reconfigure
+
+CMake tells visual studio where to find stuff... so if the CMake intermediate files are out of date VS won't be able to make sense of things, especially if things changed a lot since the last time your ran the configuration/build
+
+## run build shows godot logo and then crashes with error
+Error:
+```
+ERROR: validation check failed => condition: (file_access_success) at: rl::utils::resource::preload::scene<class rl::Level,class godot::PackedScene>::scene (C:\Users\dylan\Desktop\LocalRepos\godot-roguelite\src\util/scene.hpp:90)
+```
+
+Solution:
+	`src/util/scene.hpp`
+remove/comment line 88 to line 93
