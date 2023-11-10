@@ -2,17 +2,17 @@
 This gdextension project supports linux and windows. The linux development environment is set up to use VSCode, and the Windows development environment is set up to use Visual Studio 2022 Community Edition.
 
 # More in-depth key topics:
-[Building the gdextension](https://github.com/Mangonels/godot-roguelite/wiki/building)
+[(Visual Studio Community) Building the gdextension](https://github.com/vorlac/godot-roguelite/wiki/Building)
 
-[(Visual Studio Community) Running and debugging](https://github.com/Mangonels/godot-roguelite/wiki/Debugging-on-Visual-Studio-Community)
+[(Visual Studio Community) Running and debugging](https://github.com/vorlac/godot-roguelite/wiki/Debugging-on-Visual-Studio-Community)
 
-[CMake system layout/setup](https://github.com/Mangonels/godot-roguelite/wiki/cmake)
+[CMake system layout/setup](https://github.com/vorlac/godot-roguelite/wiki/CMake)
 
-[Folder hierarchy and root folder key files](https://github.com/Mangonels/godot-roguelite/wiki/Root-folder-setup-and-key-files)
+[Folder hierarchy and root folder key files](https://github.com/vorlac/godot-roguelite/wiki/Root-folder-setup-and-key-files)
 
-[How to use godot-roguelite as your template](https://github.com/Mangonels/godot-roguelite/wiki/Referencing-this-project-as-a-template-for-your-own)
+[How to use godot-roguelite as your template](https://github.com/vorlac/godot-roguelite/wiki/Referencing-godot%E2%80%90roguelite-as-a-template-for-your-own)
 
-[Common issues/troubleshooting](https://github.com/Mangonels/godot-roguelite/wiki/troubleshooting)
+[Common issues/troubleshooting](https://github.com/vorlac/godot-roguelite/wiki/Troubleshooting)
 
 # Orlac's quick overview:
 
