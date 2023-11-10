@@ -25,10 +25,8 @@ Run:
 Or you'll get errors when CMake reaches the first lines of `vcpkg-init.cmake`. CMake doesn't create this submodule and expects you to add it manually.
 
 Run:
-
-```git submodule add -b 4.1 https://github.com/godotengine/godot-cpp extern/godot-cpp```
+    git submodule add -b 4.1 https://github.com/godotengine/godot-cpp extern/godot-cpp
 and:
-
-```git submodule add -b 4.1 https://github.com/godotengine/godot extern/godot-engine```
+    git submodule add -b 4.1 https://github.com/godotengine/godot extern/godot-engine
 Or you'll get errors when CMake reaches the submodule segments of `godot-dev-configuration.cmake`. CMake doesn't create this submodule and expects you to add it manually.
 Note you can change the version for each repo.
