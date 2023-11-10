@@ -5,13 +5,13 @@ https://github.com/vorlac/godot-roguelite/wiki/#install-dependencies
 
 ## godot-roguelite software dependencies:
 
-Install Chocolatey with it's GUI:
-https://docs.chocolatey.org/en-us/choco/setup#install-with-cmd.exe (copy and paste the windows command to cmd)
-After that, run in cmd: choco install chocolateygui
-
-Open Chocolatey GUI from Windows search bar.
-In the chocolatey section, search:
-MinGW-w64, install first result 
+- Install Chocolatey with it's GUI:
+https://docs.chocolatey.org/en-us/choco/setup#install-with-cmd.exe 
+(copy and paste the windows command to cmd)
+- Then run in cmd: `choco install chocolateygui`
+- Open Chocolatey GUI from Windows search bar.
+- In the chocolatey section, search:
+    - MinGW-w64, install first result 
 also autoinstalls GCC, C compiler: https://gcc.gnu.org/, **gcc --version**(unrequired but noteworthy) also autoinstalls G++, C++ compiler **g++ --version**
 also autoinstalls GDB, GNU Debugger https://www.sourceware.org/gdb/ **gdb**
 LLVM, install first result, it's a compiler: https://llvm.org/ **llvm-objdump --version**
