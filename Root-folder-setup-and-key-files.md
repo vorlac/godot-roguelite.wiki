@@ -2,9 +2,8 @@
 orlac's godot-roguelite root folder structure as of 28-Oct-2023
 # .clang-format
 This file defines a set of rules which are later applied by CMake with clang, through CMakeLists.txt in order to better format our translation units and also optimize them for building.
-# .gitattributes
 
-# .gdignore
+# .gdignore (optional)
 You can add an empty .gdignore file to your extension folder so that it isn't read by Godot (some contents can cause errors since they are automatically read by Godot).
 
 **Note:** An alternative (better) approach to using .gdignore is moving your project to a lower sup folder for the project: `/project`
