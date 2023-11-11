@@ -14,8 +14,7 @@ Copy the godot-roguelite root folder setup by generating each directory in a loc
 
 It is recommended that you get to understand a bare minimum on what each file is doing and how it actually works, and also what each directory is for.
 
-Open CMakeLists.txt and change "roguelite" in line 3 to your own project's name:
-	set(GDEXTENSION_LIB_NAME roguelite)
+Open CMakeLists.txt and change "roguelite" in line 3 to your own project's name: `set(GDEXTENSION_LIB_NAME roguelite)`
 
 Open `vcpkg.json` and change the name entry to your own project's name. Make sure it's lowercase alphanumeric + hyphens and not reserved.
 
