@@ -2,7 +2,7 @@ You may want to reference and or use all/some of the setups included in the godo
 
 There are two approaches for this:
 # "Use this template" button on the godot-roguelite github repository approach
-![Pasted image 20231102172601](https://github.com/Mangonels/godot-roguelite/assets/24245302/75fecad7-be71-428d-9e02-cab39ed00d60)
+![Pasted image 20231102172601](https://github.com/vorlac/godot-roguelite/assets/24245302/9a89030e-32f6-416a-9370-9ba4744fee9b)
 
 # Manually copy each component into your own project approach (recommended)
    
@@ -15,10 +15,10 @@ First check out the [root folder setup](https://github.com/vorlac/godot-roguelit
 It is recommended that you get to understand a bare minimum on what each file is doing and how it actually works, and also what each directory is for.
 
 2. Open CMakeLists.txt and change "roguelite" in line 3 to your own project's name:
-	set(GDEXTENSION_LIB_NAME roguelite)
+`set(GDEXTENSION_LIB_NAME roguelite)`
 This will also be the name with which the gdextension .dll will be built.
 
-3. Open `vcpkg.json` and change the name entry to your own project's name. Make sure it's lowercase alphanumeric + hyphens and not reserved.
+3. Open `vcpkg.json` and change the name entry to your own project's name. Make sure it's lowercase alphanumeric + hyphens and not reserved. (same case sensitive name as in step 2 is recommended for consistency's sake)
 
 4. Run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
 Or you'll get errors when CMake reaches the first lines of `vcpkg-init.cmake`. CMake doesn't create this submodule and expects you to add it manually.
