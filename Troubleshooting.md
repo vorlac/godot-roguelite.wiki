@@ -1,8 +1,11 @@
 # Header files can't be reached (includes red underline):
-
+## Solution 1:
 	Project > Delete Cache and Reconfigure
 
 CMake tells visual studio where to find stuff... so if the CMake intermediate files are out of date VS won't be able to make sense of things, especially if things changed a lot since the last time your ran the configuration/build
+
+## Solution 2:
+Close and open Visual Studio. (yeah sometimes it takes just that)
 
 # Run build shows godot logo and then crashes with error
 Error:
