@@ -10,21 +10,22 @@ First check out the [root folder setup](https://github.com/vorlac/godot-roguelit
 
 **In the root folder:**
 
-Copy the godot-roguelite root folder setup by generating each directory in a local git repository and copying each file in the godot-roguelite root folder to your own root folder.
+1. Copy the godot-roguelite root folder setup by generating each directory in a local git repository and copying each file in the godot-roguelite root folder to your own root folder.
 
 It is recommended that you get to understand a bare minimum on what each file is doing and how it actually works, and also what each directory is for.
 
-Open CMakeLists.txt and change "roguelite" in line 3 to your own project's name: `set(GDEXTENSION_LIB_NAME roguelite)`
+2. Open CMakeLists.txt and change "roguelite" in line 3 to your own project's name:
+	set(GDEXTENSION_LIB_NAME roguelite)
+This will also be the name with which the gdextension .dll will be built.
 
-Open `vcpkg.json` and change the name entry to your own project's name. Make sure it's lowercase alphanumeric + hyphens and not reserved.
+3. Open `vcpkg.json` and change the name entry to your own project's name. Make sure it's lowercase alphanumeric + hyphens and not reserved.
 
-Run:
-`git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
+4. Run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
 Or you'll get errors when CMake reaches the first lines of `vcpkg-init.cmake`. CMake doesn't create this submodule and expects you to add it manually.
 
-Run:
-`git submodule add -b 4.1 https://github.com/godotengine/godot-cpp extern/godot-cpp`
-and:
-`git submodule add -b 4.1 https://github.com/godotengine/godot extern/godot-engine`
+5. Run: `git submodule add -b 4.1 https://github.com/godotengine/godot-cpp extern/godot-cpp`
+and: `git submodule add -b 4.1 https://github.com/godotengine/godot extern/godot-engine`
 Or you'll get errors when CMake reaches the submodule segments of `godot-dev-configuration.cmake`. CMake doesn't create this submodule and expects you to add it manually.
 Note you can change the version for each repo.
+
+6. Go to `/project/` and locate the `.gdextension` file (which should be the one that's been copied from godot-roguelite). Change it's name to the same as the one you set in step 2. Also open the file and change the name of the library for each path to your step 2 name (case sensitive).
