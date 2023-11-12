@@ -8,11 +8,12 @@ To do so just select either:
 - gdextension (project): runs the game directly without even opening the editor.
 or 
 - gdextension (editor): opens the editor so you can run the game from there.
-![Pasted image 20231101220137](https://github.com/Mangonels/godot-roguelite/assets/24245302/a48fa4a5-31e1-4c58-86dc-70fdc3d17055)
+![Pasted image 20231101220137](https://github.com/vorlac/godot-roguelite/assets/24245302/319f06b8-054c-4e85-811e-4db248892300)
+
 **Any changes to the code also get compiled straight into the .dll before running the game.**
 ## Debugging: breakpoints
 
 You can place breakpoints and the code flow will pause on them mid through execution.
-![Pasted image 20231102182450](https://github.com/Mangonels/godot-roguelite/assets/24245302/5d34446b-b7f0-46d6-af61-1603d4100580)
+![Pasted image 20231102182450](https://github.com/vorlac/godot-roguelite/assets/24245302/1a6a0c00-08a1-4312-892e-0df32ab70ea1)
 
 If you are attempting to replicate this debugging setup on your own project, make sure your .vs folder also contains godot-roguelite's `.vs/launch.vs.json` (custom launch command)
