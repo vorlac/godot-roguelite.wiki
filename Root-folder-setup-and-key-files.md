@@ -1,4 +1,4 @@
-![Pasted image 20231028124059](https://github.com/Mangonels/godot-roguelite/assets/24245302/d49dc067-d5b0-4a9e-ab23-0d6ef7a7be7a)
+![Pasted image 20231028124059](https://github.com/vorlac/godot-roguelite/assets/24245302/80a0728c-67e8-45c7-bc21-e2683151c0a9)
 orlac's godot-roguelite root folder structure as of 28-Oct-2023
 # .gdignore (optional)
 You can add an empty .gdignore file to your extension folder so that it isn't read by Godot (some contents can cause errors since they are automatically read by Godot).
@@ -40,6 +40,6 @@ The compiler configuration is chosen automatically depending on which compiler w
 
 Debug or Release compiler modes for MSVC can be chosen in one of VS's tabs:
 
-![Pasted image 20231028190017](https://github.com/Mangonels/godot-roguelite/assets/24245302/31e88264-853d-45af-8e3e-36dfed4af741)
+![Pasted image 20231028190017](https://github.com/vorlac/godot-roguelite/assets/24245302/b0544a19-51ec-46ab-b63f-6ea69e44ae78)
 
 `clang` can also be used as compiler and displayed among these options by removing the "condition" entry in the "clang" base entry.
