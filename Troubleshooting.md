@@ -26,3 +26,6 @@ With the CMake addon installed, you may have the `Tools > Options > CMake, “En
 This can cause editor lag when adding new classes through the VS Community editor, and also proposes changes to the cmake files (which you most likely won't want).
 
 Toggle the automatic CMake script modification off to avoid issues with this.
+
+![image](https://github.com/vorlac/godot-roguelite/assets/24245302/a642c821-44df-468c-b49d-e4939be1c901)
+![image](https://github.com/vorlac/godot-roguelite/assets/24245302/78ca61d6-896a-4373-b16e-1b33857f7e02)
