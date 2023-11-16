@@ -7,7 +7,7 @@ CMake tells visual studio where to find stuff... so if the CMake intermediate fi
 ## Solution 2:
 Close and open Visual Studio. (yeah sometimes it takes just that)
 
-# Running a buildt godot-roguelite game shows godot logo and then crashes with error
+# Running the built godot-roguelite game shows godot logo and then crashes with error
 Error:
 ```
 ERROR: validation check failed => condition: (file_access_success) at: rl::utils::resource::preload::scene<class rl::Level,class godot::PackedScene>::scene (C:\Users\dylan\Desktop\LocalRepos\godot-roguelite\src\util/scene.hpp:90)
