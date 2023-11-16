@@ -27,5 +27,4 @@ This can cause editor lag when adding new classes through the VS Community edito
 
 Toggle the automatic CMake script modification off to avoid issues with this.
 
-![image](https://github.com/vorlac/godot-roguelite/assets/24245302/a642c821-44df-468c-b49d-e4939be1c901)
-![image](https://github.com/vorlac/godot-roguelite/assets/24245302/78ca61d6-896a-4373-b16e-1b33857f7e02)
+![image](https://github.com/vorlac/godot-roguelite/assets/24245302/308ea699-9251-4ada-b9e1-327863288007)
