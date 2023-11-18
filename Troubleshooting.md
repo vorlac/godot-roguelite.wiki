@@ -7,6 +7,14 @@ CMake tells visual studio where to find stuff... so if the CMake intermediate fi
 ## Solution 2:
 Close and open Visual Studio. (yeah sometimes it takes just that)
 
+## Solution 3:
+Close the project in vs.
+Delete `.out` folder
+In vs let cmake run when the vs project opens or hit `delete cache and reconfigure`.
+Make sure the `.out` folder regenerates.
+Run a gdextension build.
+After the build finishes, wait a while and see if intellisense recovers.
+
 # Running the built godot-roguelite game shows godot logo and then crashes with error
 Error:
 ```
