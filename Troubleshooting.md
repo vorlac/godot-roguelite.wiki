@@ -11,7 +11,7 @@ Close and open Visual Studio. (yeah sometimes it takes just that)
 1. Close the project in vs.
 2. Delete `.out` folder
 3. In vs let cmake run when the vs project opens or hit `delete cache and reconfigure`.
-4. Make sure the `.out` folder regenerates.
+4. Make sure the `.out` folder regenerates. If it doesn't after 30s, edit CMakeLists.txt (eg: add a space, remove and save). That should get the .out file back.
 5. Run a gdextension build.
 6. After the build finishes, wait a while and see if intellisense recovers.
 
