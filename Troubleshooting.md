@@ -17,6 +17,7 @@ Close and open Visual Studio. (yeah sometimes it takes just that)
 
 ## Solution 5:
 Change the debugger back and forth and let VS rest for a while each change.
+
 ![image](https://github.com/vorlac/godot-roguelite/assets/24245302/37f21cb3-d994-442f-a3c5-bad6939ef785)
 
 # Running the built godot-roguelite game shows godot logo and then crashes with error
