@@ -1,6 +1,6 @@
 # Header files can't be reached (includes red underline):
 ## Solution 1:
-	Project > Delete Cache and Reconfigure
+`Project > Delete Cache and Reconfigure`
 ## Solution 2:
 Close and open Visual Studio. (yeah sometimes it takes just that)
 
