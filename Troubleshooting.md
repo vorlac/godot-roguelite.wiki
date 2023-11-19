@@ -12,6 +12,12 @@ Close and open Visual Studio. (yeah sometimes it takes just that)
 5. Run a gdextension build.
 6. After the build finishes, wait a while and see if intellisense recovers.
 
+## Solution 4:
+`Project > Rescan Solution`
+
+## Solution 5:
+Change the debugger back and forth and let VS rest for a while each change.
+
 # Running the built godot-roguelite game shows godot logo and then crashes with error
 Error:
 ```
