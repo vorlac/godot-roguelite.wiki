@@ -16,6 +16,7 @@ This script (includes various other `.cmake` scripts for specific functions) con
 
 # Visual Studio Community:
 The CMake configuration may run automatically right when we open the project from Visual Studio Community (as folder).
-We can also force it to run with `Project > Delete Cache and Reconfigure`. It will also re-run if we edit any of the cmale related scripts.
+
+We can also force it to run with `Project > Delete Cache and Reconfigure`. It will also re-run if we edit any of the cmake related scripts.
 
 **CMake tools add-on** is required for this to work, and the .vs (visual studio project) needs to also be in the same root folder as `CMakeLists.txt`
