@@ -1,7 +1,7 @@
 Notes based on:
 https://github.com/vorlac/godot-roguelite/wiki#cmake-configuration
 
-#About CMake in godot-roguelite:
+# About CMake in godot-roguelite:
 godot-roguelite project has heavy use of CMake for:
 - Submodule initializations: `extern/godot-engine`, `extern/godot-cpp`, and `extern/vcpkg`
 - Configuring vcpkg for quick use of 3rd dependencies for CMake.
