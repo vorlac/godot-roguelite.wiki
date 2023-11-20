@@ -13,6 +13,7 @@ The key part of the whole CMake system is a script called `CMakeLists.txt` in go
 
 This script (includes various other `.cmake` scripts for specific functions) configures our gdextension .dll build that will be constructed when running Build (CNTRL+B) from Visual Studio Community.
 
-The CMake configuration runs automatically right when we open the Visual Studio project.
+The CMake configuration may run automatically right when we open the Visual Studio project.
+We can also force it to run with `Project > Delete Cache and Reconfigure`. It will also re-run if we edit any of the cmale related scripts.
 
 **CMake tools add-on** for Visual Studio Community is required for this to work, and the .vs (visual studio project) needs to also be in the same root folder as `CMakeLists.txt`
