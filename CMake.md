@@ -1,6 +1,7 @@
 Notes based on:
 https://github.com/vorlac/godot-roguelite/wiki#cmake-configuration
 
+#About CMake in godot-roguelite:
 godot-roguelite project has heavy use of CMake for:
 - Submodule initializations: `extern/godot-engine`, `extern/godot-cpp`, and `extern/vcpkg`
 - Configuring vcpkg for quick use of 3rd dependencies for CMake.
@@ -13,7 +14,8 @@ The key part of the whole CMake system is a script called `CMakeLists.txt` in go
 
 This script (includes various other `.cmake` scripts for specific functions) configures our gdextension .dll build that will be constructed when running Build (CNTRL+B) from Visual Studio Community.
 
+# Visual Studio Community:
 The CMake configuration may run automatically right when we open the Visual Studio project.
 We can also force it to run with `Project > Delete Cache and Reconfigure`. It will also re-run if we edit any of the cmale related scripts.
 
-**CMake tools add-on** for Visual Studio Community is required for this to work, and the .vs (visual studio project) needs to also be in the same root folder as `CMakeLists.txt`
+**CMake tools add-on** is required for this to work, and the .vs (visual studio project) needs to also be in the same root folder as `CMakeLists.txt`
