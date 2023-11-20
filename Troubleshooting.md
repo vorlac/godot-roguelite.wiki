@@ -1,6 +1,10 @@
 # Header files can't be reached (includes red underline):
+Symptoms may include intellisense failing to detect classes and/or plainly unreachable classes (noticed in errors when building).
+This issue may occur while creating a godot-roguelite copy project or just moving/messing around with the original godot-roguelite repo.
+
 ## Solution 1:
 `Project > Delete Cache and Reconfigure`
+
 ## Solution 2:
 Close and open Visual Studio. (yeah sometimes it takes just that)
 
