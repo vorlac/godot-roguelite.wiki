@@ -6,9 +6,13 @@ This issue may occur while creating a [godot-roguelite copy project](https://git
 `Project > Delete Cache and Reconfigure`
 
 ## Solution 2:
-Close and open Visual Studio. (yeah sometimes it takes just that)
+Building may not fail even if your intellisense does, and it may actually fix your intellisense issue (if that's your only issue).
+`Build > Build gdextension`
 
 ## Solution 3:
+Close and open Visual Studio. (yeah sometimes it takes just that)
+
+## Solution 4:
 1. Close the project in vs.
 2. Delete `.out` folder
 3. In vs let cmake run when the vs project opens or hit `delete cache and reconfigure`.
@@ -16,10 +20,10 @@ Close and open Visual Studio. (yeah sometimes it takes just that)
 5. Run a gdextension build.
 6. After the build finishes, wait a while and see if intellisense recovers.
 
-## Solution 4:
+## Solution 5:
 `Project > Rescan Solution`
 
-## Solution 5:
+## Solution 6:
 Change the debugger back and forth and let VS rest for a while each change.
 
 ![image](https://github.com/vorlac/godot-roguelite/assets/24245302/37f21cb3-d994-442f-a3c5-bad6939ef785)
