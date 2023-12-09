@@ -1,5 +1,3 @@
-# Building the godot-roguelite gdextension .dll
-
 You can run a build from VS Community with (check the shortkeys since they may differ): `Build > Build All`
 
 When building from VS Community, CMakeLists.txt configures the build, and builds the gdextension as a .dll.
