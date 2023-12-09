@@ -33,7 +33,7 @@ To ensure everything works as it should for the project setup/configuration/buil
 1. `scons`
     * If scons isn't available as a standalone package, install it with pip once you have the python package installed: `pip install scons`
 
-If you need help installing these dependencies, you can follow this [detailed guide](https://github.com/vorlac/godot-roguelite/wiki/How-to-install-every-dependency).
+If you need help installing these dependencies, you can follow this [detailed guide](https://github.com/vorlac/godot-roguelite/wiki/How-to-install-all-of-the-required-dependencies).
 
 ## Linux Setup
 1. Install [VSCode](https://code.visualstudio.com/)
