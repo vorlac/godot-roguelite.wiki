@@ -2,7 +2,7 @@
 This gdextension project supports linux and windows. The linux development environment is set up to use VSCode, and the Windows development environment is set up to use Visual Studio 2022 Community Edition.
 
 # In-depth key topics:
-[How to install all of the required dependencies](https://github.com/vorlac/godot-roguelite/wiki/How-to-install-all-of-the-required-dependencies)
+[Windows 10 - How to install all of the required dependencies](https://github.com/vorlac/godot-roguelite/wiki/How-to-install-all-of-the-required-dependencies)
 
 [Visual Studio Community - Building the gdextension](https://github.com/vorlac/godot-roguelite/wiki/Visual-Studio-Community-%E2%80%90-Building-the-gdextension)
 
@@ -32,8 +32,6 @@ To ensure everything works as it should for the project setup/configuration/buil
 1. `python`
 1. `scons`
     * If scons isn't available as a standalone package, install it with pip once you have the python package installed: `pip install scons`
-
-If you need help installing these dependencies, you can follow this [detailed guide](https://github.com/vorlac/godot-roguelite/wiki/How-to-install-all-of-the-required-dependencies).
 
 ## Linux Setup
 1. Install [VSCode](https://code.visualstudio.com/)
