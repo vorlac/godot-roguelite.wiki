@@ -1,9 +1,7 @@
-# Dependencies setup on Windows 10:
-
 Notes based on:
 https://github.com/vorlac/godot-roguelite/wiki/#install-dependencies
 
-## godot-roguelite software dependencies:
+# godot-roguelite dependencies:
 
 - Install Chocolatey with it's GUI:
 https://docs.chocolatey.org/en-us/choco/setup#install-with-cmd.exe 
@@ -21,7 +19,7 @@ also autoinstalls CLANG https://clang.llvm.org/ `clang --version`
 - Download Python from here: https://www.python.org/downloads/ (make sure you check the pip and environment variable toggles) `python --version`
 - Run in cmd: `pip install scons` `scons --version`
 
-## godot-roguelite visual studio community addon dependencies
+# godot-roguelite visual studio community addon dependencies
 
 Install any recent version of visual studio community, which will also provide you with "visual studio installer", open it and click the "Modify" button for your your version (eg VSC 2022).
 
@@ -33,7 +31,7 @@ Find and install the following components from either the Workloads tab, or on t
 
 and then click "Modify" again to install these addons to your VS version.
 
-## First CMake run on visual studio
+# First CMake run on visual studio
 Once you are done with all of the dependencies:
 
 Open Godot-Roguelite with Visual Studio 2022 Comunity as a folder.
