@@ -6,7 +6,7 @@ There are two approaches for this:
 
 # Manually copy each component into your own project approach (recommended)
    
-First check out the [root folder setup](https://github.com/vorlac/godot-roguelite/wiki/Root-folder-setup-and-key-files) since it contains the most essential distribution of elements for the godot-roguelite gdextension project approach.
+First check out the [root folder setup](https://github.com/vorlac/godot-roguelite/wiki/Folder-hierarchy-and-root-folder-key-files) since it contains the most essential distribution of elements for the godot-roguelite gdextension project approach.
 
 **In the root folder:**
 
