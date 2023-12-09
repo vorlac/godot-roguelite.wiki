@@ -40,7 +40,7 @@ remove/comment line 88 to line 93
 
 # Cannot read .dll error when VS Building
 Pre Godot 4.2 The godot project needs to be closed in order for the dll library to be built.
-It's also noteworthy to mention that you don't need to have the editor open at all in order to [build and test your game after changing the code](https://github.com/vorlac/godot-roguelite/wiki/Debugging-on-Visual-Studio-Community).
+It's also noteworthy to mention that you don't need to have the editor open at all in order to [build and test your game after changing the code](https://github.com/vorlac/godot-roguelite/wiki/Visual-Studio-Community-%E2%80%90-Running-and-debugging).
 
 # Proposed CMake Script Changes + Editor lag when adding classes through Visual Studio Community
 With the CMake addon installed, you may have the `Tools > Options > CMake, “Enable automatic CMake script modification` toggle on (it's on by default).
