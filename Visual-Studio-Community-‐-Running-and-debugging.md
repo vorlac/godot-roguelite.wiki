@@ -1,7 +1,6 @@
 Notes based on:
 https://github.com/vorlac/godot-roguelite/wiki#debugging
 
-# Running the game from Visual Studio Community
 With the godot-roguelite setup, you can run the game straight from Visual Studio Community 2022! I know right? It's amazing.
 
 To do so just select either:
