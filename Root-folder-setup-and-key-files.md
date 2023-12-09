@@ -32,7 +32,7 @@ Contains the C++ source code for the gdextension library.
 # CMakeLists.txt
 This defines the procedure and configuration for when a build is executed in visual studio community.
 
-More on: [CMake](https://github.com/Mangonels/godot-roguelite/wiki/cmake).
+More on: [CMake](https://github.com/vorlac/godot-roguelite/wiki/CMake).
 # CMakePresets.json
 This file defines various configurations for each compiler.
 
