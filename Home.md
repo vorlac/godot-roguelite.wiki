@@ -2,19 +2,19 @@
 This gdextension project supports linux and windows. The linux development environment is set up to use VSCode, and the Windows development environment is set up to use Visual Studio 2022 Community Edition.
 
 # More in-depth key topics:
-[How to install all of the required dependencies](https://github.com/vorlac/godot-roguelite/wiki/How-to-install-every-dependency)
+[How to install all of the required dependencies](https://github.com/vorlac/godot-roguelite/wiki/How-to-install-all-of-the-required-dependencies)
 
-[Visual Studio Community - Building the gdextension](https://github.com/vorlac/godot-roguelite/wiki/Building)
+[Visual Studio Community - Building the gdextension](https://github.com/vorlac/godot-roguelite/wiki/Visual-Studio-Community-%E2%80%90-Building-the-gdextension)
 
-[Visual Studio Community - Running and debugging](https://github.com/vorlac/godot-roguelite/wiki/Debugging-on-Visual-Studio-Community)
+[Visual Studio Community - Running and debugging](https://github.com/vorlac/godot-roguelite/wiki/Visual-Studio-Community-%E2%80%90-Running-and-debugging)
 
-[CMake system layout/setup](https://github.com/vorlac/godot-roguelite/wiki/CMake)
+[CMake system layout/setup](https://github.com/vorlac/godot-roguelite/wiki/CMake-system-layout-setup)
 
-[Folder hierarchy and root folder key files](https://github.com/vorlac/godot-roguelite/wiki/Root-folder-setup-and-key-files)
+[Folder hierarchy and root folder key files](https://github.com/vorlac/godot-roguelite/wiki/Folder-hierarchy-and-root-folder-key-files)
 
-[Templating - Referencing godot‐roguelite as a template for your own project](https://github.com/vorlac/godot-roguelite/wiki/Referencing-godot%E2%80%90roguelite-as-a-template-for-your-own-project)
+[Templating - Referencing godot‐roguelite as a template for your own project](https://github.com/vorlac/godot-roguelite/wiki/Templating-%E2%80%90-Referencing-godot%E2%80%90roguelite-as-a-template-for-your-own-project)
 
-[Common issues/troubleshooting](https://github.com/vorlac/godot-roguelite/wiki/Troubleshooting)
+[Common issues/troubleshooting](https://github.com/vorlac/godot-roguelite/wiki/Common-issues-troubleshooting)
 
 # Orlac's quick overview:
 
