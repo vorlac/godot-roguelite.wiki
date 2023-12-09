@@ -4,15 +4,15 @@ This gdextension project supports linux and windows. The linux development envir
 # More in-depth key topics:
 [How to install all of the required dependencies](https://github.com/vorlac/godot-roguelite/wiki/How-to-install-every-dependency)
 
-[(Visual Studio Community) Building the gdextension](https://github.com/vorlac/godot-roguelite/wiki/Building)
+[Visual Studio Community - Building the gdextension](https://github.com/vorlac/godot-roguelite/wiki/Building)
 
-[(Visual Studio Community) Running and debugging](https://github.com/vorlac/godot-roguelite/wiki/Debugging-on-Visual-Studio-Community)
+[Visual Studio Community - Running and debugging](https://github.com/vorlac/godot-roguelite/wiki/Debugging-on-Visual-Studio-Community)
 
 [CMake system layout/setup](https://github.com/vorlac/godot-roguelite/wiki/CMake)
 
 [Folder hierarchy and root folder key files](https://github.com/vorlac/godot-roguelite/wiki/Root-folder-setup-and-key-files)
 
-[(Templating) Referencing godot‐roguelite as a template for your own project](https://github.com/vorlac/godot-roguelite/wiki/Referencing-godot%E2%80%90roguelite-as-a-template-for-your-own-project)
+[Templating - Referencing godot‐roguelite as a template for your own project](https://github.com/vorlac/godot-roguelite/wiki/Referencing-godot%E2%80%90roguelite-as-a-template-for-your-own-project)
 
 [Common issues/troubleshooting](https://github.com/vorlac/godot-roguelite/wiki/Troubleshooting)
 
