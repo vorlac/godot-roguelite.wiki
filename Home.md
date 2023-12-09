@@ -14,6 +14,8 @@ This gdextension project supports linux and windows. The linux development envir
 
 [Templating - Referencing godot‐roguelite as a template for your own project](https://github.com/vorlac/godot-roguelite/wiki/Templating-%E2%80%90-Referencing-godot%E2%80%90roguelite-as-a-template-for-your-own-project)
 
+[Updating an installed setup to newer godot versions (godot-roguelite & custom template)]()
+
 [Common issues/troubleshooting](https://github.com/vorlac/godot-roguelite/wiki/Common-issues-troubleshooting)
 
 # Orlac's quick overview:
