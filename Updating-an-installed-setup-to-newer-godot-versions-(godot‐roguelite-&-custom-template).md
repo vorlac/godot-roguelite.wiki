@@ -1,11 +1,11 @@
 Eventually it may occur that godot updates, (roguelite should soon after, but if it doesn't, you can PR an update yourself). 
 
-In such cases you will have to update your local copy of `godot-roguelite` or custom [templated setup](https://github.com/vorlac/godot-roguelite/wiki/Templating-%E2%80%90-Referencing-godot%E2%80%90roguelite-as-a-template-for-your-own-project). 
+In such cases you will have to update your local copy of `godot-roguelite` (if you pulled commits that update the godot version) or custom [templated setup](https://github.com/vorlac/godot-roguelite/wiki/Templating-%E2%80%90-Referencing-godot%E2%80%90roguelite-as-a-template-for-your-own-project). 
 
 This procedure should allow you to cleanly stay up to date on your side (pulling the new godot-roguelite commits alone may be insufficient to get your setup fully working properly on a newer godot version):
 
 1. Open `.gitmodules` and change/make sure that the `godot-cpp` & `godot-engine` `branch` versions point to the new godot version.
-2. (may already be applied in godot-roguelite) Go to the `godot-engine` and `godot-cpp` module url paths, which should be where their submodules where generated, and run (you can use gitbash to run git commands in that directory or just change directory in a windows console): 
+2. (may already be applied in godot-roguelite) Go to the `godot-engine` and `godot-cpp` module url paths, which should be where their submodules where generated, and run for each directory (you can use gitbash to run git commands in each directory or just change directory in a windows console): 
 	1. `git checkout master`
 	2. `git pull`
 	3. `git checkout <NewBranchForVersionNumber>` eg: `git checkout 4.2`
