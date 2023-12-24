@@ -35,6 +35,6 @@ and then click "Modify" again to install these addons to your VS version.
 Once you are done with all of the dependencies:
 
 Open Godot-Roguelite with Visual Studio 2022 Comunity as a folder.
-The CMake script included in the project may run automatically, wait until it finishes or run it manually.
+The CMake script included in the project may run automatically, wait until it finishes or run it manually (`Project > Delete Cache and Reconfigure`).
 
 Then you can run your first gdextension .dll build: `Build > Build gdextension`
