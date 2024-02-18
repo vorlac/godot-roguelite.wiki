@@ -23,8 +23,8 @@ This will also be the name with which the gdextension .dll will be built.
 4. Run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
 Or you'll get errors when CMake reaches the first lines of `vcpkg-init.cmake`. CMake doesn't create this submodule and expects you to add it manually.
 
-5. Run: `git submodule add -b 4.1 https://github.com/godotengine/godot-cpp extern/godot-cpp`
-and: `git submodule add -b 4.1 https://github.com/godotengine/godot extern/godot-engine`
+5. Run: `git submodule add -b 4.2 https://github.com/godotengine/godot-cpp extern/godot-cpp`
+and: `git submodule add -b 4.2 https://github.com/godotengine/godot extern/godot-engine`
 Or you'll get errors when CMake reaches the submodule segments of `godot-dev-configuration.cmake`. CMake doesn't create this submodule and expects you to add it manually.
 Note you can change the version for each repo.
 
