@@ -1,7 +1,7 @@
 # Godot Roguelite - C++ gdextension template:
 This gdextension project supports linux and windows. The linux development environment is set up to use VSCode, and the Windows development environment is set up to use Visual Studio 2022 Community Edition.
 
-# In-depth key topics:
+# In-depth setup topics:
 [Windows 10 - How to install all of the required dependencies](https://github.com/vorlac/godot-roguelite/wiki/Windows-10-%E2%80%90-How-to-install-all-of-the-required-dependencies)
 
 [Visual Studio Community - Building the gdextension](https://github.com/vorlac/godot-roguelite/wiki/Visual-Studio-Community-%E2%80%90-Building-the-gdextension)
