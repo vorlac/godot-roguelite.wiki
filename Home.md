@@ -1,4 +1,4 @@
-# Orlac's Godot C++ gdextension:
+# Roguelite - Godot C++ gdextension template:
 This gdextension project supports linux and windows. The linux development environment is set up to use VSCode, and the Windows development environment is set up to use Visual Studio 2022 Community Edition.
 
 # In-depth key topics:
