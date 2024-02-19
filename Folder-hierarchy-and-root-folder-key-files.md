@@ -43,3 +43,8 @@ Debug or Release compiler modes for MSVC can be chosen in one of VS's tabs:
 ![Pasted image 20231028190017](https://github.com/vorlac/godot-roguelite/assets/24245302/b0544a19-51ec-46ab-b63f-6ea69e44ae78)
 
 `clang` can also be used as compiler and displayed among these options by removing the "condition" entry in the "clang" base entry.
+
+# vcpkg.json
+This `.json` file is used by vcpkg (a dependency manager setup at `cmake/vcpkg.make`) to locate package dependencies, you can later include.
+You can check available packages here https://vcpkg.io/en/packages which you can then list by their name in the "dependencies" list within this file.
+You can later use "find_package"in the 3rd party library setup/configuration section of `CMakeLists.txt` and reference that package for linking in "target_link_libraries"
