@@ -4,7 +4,7 @@ CMakeLists.txt should have configured the build for your compiler. The gdextensi
 
 The .dll gets placed in `\project\bin\`, it is later referenced by the godot project through `\project\roguelite.gdextension`
 
-This is thanks to the [CMake](https://github.com/vorlac/godot-roguelite/wiki/CMake-system-layout-setup) tools add-on, and the project being in the same directory as CMakeLists.txt
+This is thanks to the [CMake](https://github.com/vorlac/godot-roguelite/wiki/CMake-%E2%80%90-system-layout-setup) tools add-on, and the project being in the same directory as CMakeLists.txt
 
 With how the CMakeLists.txt is written right now, the .dll will be built for the system we are running on.
 Note (not included in godot-roguelite setup): You can have CMake generate binaries for other platforms through things called **cross compilers** it's easier to set that up on Linux though since most of the tools you need are simple packages to install.
