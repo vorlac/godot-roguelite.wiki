@@ -43,6 +43,7 @@ are all identifiers which are specified in each project's `CMakeLists.txt`.
 
 Alternatively you can also find out the library identifiers by reading the CMake process output when opening the VS project after having added the library names to `vcpkg.json`, which displays some linking instructions for CMakeLists.txt, including the identifiers.
 # Libraries not included in the vcpkg ports list
+<WIP> *Libraries that use CMake but aren't registered with vcpkg, and libraries that don't use CMake build system at all are trickier, so this section is a WIP, yet here's some ideas:*
 
 Firstly, see if the library you are trying to link has a guide on how to add it to your project, some libraries even provide information on how to link them using CMake (for example on their github page if existing).
 
@@ -57,7 +58,9 @@ If the library also uses CMake as it's own build system, you can try adding it a
    
    note that the path is relative for this example so you should run this command from the root path for your project).
 2. Run the following command for initializing the submodule and fetching the repo code to populate the directory: 
+
 ```git submodule update --init --recursive```
+
 3. Add 
 
    ```add_subdirectory(${CMAKE_CURRENT_SOURCE_DIR}/extern/libraryname)``` 
