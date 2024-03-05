@@ -5,14 +5,13 @@ There are two approaches for this:
 ![Pasted image 20231102172601](https://github.com/vorlac/godot-roguelite/assets/24245302/9a89030e-32f6-416a-9370-9ba4744fee9b)
 
 # Manually copy each component into your own project approach (recommended)
-   
-First check out the [root folder setup](https://github.com/vorlac/godot-roguelite/wiki/Folder-hierarchy-and-root-folder-key-files) since it contains the most essential distribution of elements for the godot-roguelite gdextension project approach.
+
+It is recommended that you get to understand a bare minimum on what each file is doing and how it actually works, and also what each directory is for.
+Check out the [root folder setup](https://github.com/vorlac/godot-roguelite/wiki/Folder-hierarchy-and-root-folder-key-files) since it contains the most essential distribution of elements for the godot-roguelite gdextension project approach.
 
 **In the root folder:**
 
-1. Copy the godot-roguelite root folder setup by generating each directory in a local git repository and copying each file in the godot-roguelite root folder to your own root folder.
-
-It is recommended that you get to understand a bare minimum on what each file is doing and how it actually works, and also what each directory is for.
+1. Copy the godot-roguelite root folder setup by copying each directory and each file in from godot-roguelite root folder to your own root folder (you'd likely want to also consider making your folder a git repository).
 
 2. Open CMakeLists.txt and change "roguelite" in line 3 to your own project's name:
 `set(GDEXTENSION_LIB_NAME roguelite)`
