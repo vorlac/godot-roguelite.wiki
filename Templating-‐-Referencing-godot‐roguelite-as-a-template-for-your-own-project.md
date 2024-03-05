@@ -1,12 +1,14 @@
 You may want to reference and or use all/some of the setups included in the godot-roguelite project for your own project.
 
 There are two recommended approaches for this:
-# "Use this template" button on the godot-roguelite github repository approach
-![Pasted image 20231102172601](https://github.com/vorlac/godot-roguelite/assets/24245302/9a89030e-32f6-416a-9370-9ba4744fee9b)
-This approach may preserve the existing submodules located in the `/extern` folder. (you'll still have to [update them](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) eventually though)
+# "Use this template > create new repository" button on the godot-roguelite github repository approach
+![image](https://github.com/vorlac/godot-roguelite/assets/24245302/9f9aa710-e432-48a5-9d67-f303e04bb623)
+This approach will allow you to create your own cloned repository based on riguelite, you can then pull and manage using git (or github desktop, sourcetree, fork... whatever your source control software of choice may be).
+
+Doing this may preserve the existing submodules located in the `/extern` folder. (you'll still have to [update them](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) eventually though)
 If you just want to mess around with the roguelite project and don't want to make it into your own project, this is likely quickest way.
 
-If you want to make your own project based on this template, you can still follow some of the steps from manual copy to adapt it into your own project.
+If you want to make your own project based on this template, you can still follow some of the steps from manual copy to adapt it into your own project, specified below.
 # Manually copy each component into your own project approach (recommended)
 
 It is recommended that you get to understand a bare minimum on what each file is doing and how it actually works, and also what each directory is for.
