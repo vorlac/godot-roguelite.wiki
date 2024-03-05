@@ -9,16 +9,16 @@ Important: Libraries also must be defined by their name in [vcpkg.json](https://
 Relevant vcpkg CMakeLists.txt lines:
 
 Run the vcpkg initializer:
-`include(vcpkg-init)`
+```include(vcpkg-init)```
 
 Install vcpkg dependencies:
-`include(vcpkg-install-deps)`
+```include(vcpkg-install-deps)```
 
 2 default 3rd party libraries are linked for godot-roguelite:
 
 [Find 3rd party libs with vcpkg](https://github.com/vorlac/godot-roguelite/blob/eb2c8edf247c8ad7082933c1427f8559f47cfbcd/CMakeLists.txt#L172):
-`find_package(fmt CONFIG REQUIRED)`
-`find_package(spdlog CONFIG REQUIRED)`
+```find_package(fmt CONFIG REQUIRED)```
+```find_package(spdlog CONFIG REQUIRED)```
 
 [Link libraries](https://github.com/vorlac/godot-roguelite/blob/eb2c8edf247c8ad7082933c1427f8559f47cfbcd/CMakeLists.txt#L301):
 ```
