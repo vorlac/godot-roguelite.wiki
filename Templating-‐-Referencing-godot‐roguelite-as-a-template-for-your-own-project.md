@@ -37,7 +37,7 @@ Note you can change the version for each repo.
 
 6. Go to `/project/` and locate the `.gdextension` file (which should be the one that's been copied from godot-roguelite). Change it's name to the same as the one you set in step 2. Also open the file and change the name of the library for each path to your step 2 name (case sensitive).
 
-7. Clear the contents of `src/` you are not interested in, although there's some nifty code in there I'd check out if you're interested in learning some basic godot API usage for C++.
+7. Clear the contents of `src/` you are not interested in, keep in mind the original roguelite project has some nifty code in there I'd recommend checking out if you're interested in learning some basic godot API usage for C++.
 
 8. Clear all contents in `project/`, except for the previously custom named `.gdextension` file, and start your own godot project inside this folder.
 
