@@ -8,7 +8,7 @@ This approach will allow you to create your own cloned repository based on rogue
 Doing this may preserve the existing submodules located in the `/extern` folder. (you'll still have to [update them](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) eventually though)
 
 Then you can follow some of steps 2, 3 & 6 from manual copy to adapt it into your own project, specified below.
-# Manually copy each component into your own project approach (recommended)
+# Manually copy or generate each component into your own project approach (recommended)
 This approach envolves taking a look at this repository, looking at downloaded zip contents from this repo, or looking at a cloned repository from roguelite (from the previous approach), to build our own project while changing some key elements from roguelite. For only adapting a cloned repository ignore steps 1, 4 & 5.
 
 It is recommended that you get to understand a bare minimum on what each file is doing and how it actually works, and also what each directory is for.
