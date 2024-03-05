@@ -8,7 +8,7 @@ This gdextension project supports linux and windows. The linux development envir
 
 [Visual Studio Community - Running and debugging](https://github.com/vorlac/godot-roguelite/wiki/Visual-Studio-Community-%E2%80%90-Running-and-debugging)
 
-[CMake system layout/setup](https://github.com/vorlac/godot-roguelite/wiki/CMake-system-layout-setup)
+[CMake - system layout/setup](https://github.com/vorlac/godot-roguelite/wiki/CMake-%E2%80%90-system-layout-setup)
 
 [Folder hierarchy and root folder key files](https://github.com/vorlac/godot-roguelite/wiki/Folder-hierarchy-and-root-folder-key-files)
 
