@@ -21,11 +21,13 @@ Install vcpkg dependencies:
 `find_package(spdlog CONFIG REQUIRED)`
 
 [Link libraries](https://github.com/vorlac/godot-roguelite/blob/eb2c8edf247c8ad7082933c1427f8559f47cfbcd/CMakeLists.txt#L301):
-```target_link_libraries(${PROJECT_NAME}
+```
+target_link_libraries(${PROJECT_NAME}
     PUBLIC godot::cpp
     PRIVATE fmt::fmt
     PRIVATE fmt::fmt-header-only
-    PRIVATE spdlog::spdlog_header_only```
+    PRIVATE spdlog::spdlog_header_only
+```
 
 PUBLIC: Would mean that other targets could access functionality from those libraries as well.
 PRIVATE: Means just it's scoped to that binary and nothing else
