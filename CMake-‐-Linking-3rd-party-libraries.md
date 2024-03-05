@@ -20,7 +20,7 @@ Install vcpkg dependencies:
 ```find_package(fmt CONFIG REQUIRED)```
 ```find_package(spdlog CONFIG REQUIRED)```
 
-[Link libraries](https://github.com/vorlac/godot-roguelite/blob/eb2c8edf247c8ad7082933c1427f8559f47cfbcd/CMakeLists.txt#L301):
+[Link libraries](https://github.com/vorlac/godot-roguelite/blob/eb2c8edf247c8ad7082933c1427f8559f47cfbcd/CMakeLists.txt#L299):
 ```
 target_link_libraries(${PROJECT_NAME}
     PUBLIC godot::cpp
