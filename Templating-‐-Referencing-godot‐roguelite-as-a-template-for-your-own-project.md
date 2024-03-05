@@ -1,9 +1,9 @@
 You may want to reference and or use all/some of the setups included in the godot-roguelite project for your own project.
 
-There are two approaches for this:
+There are two recommended approaches for this:
 # "Use this template" button on the godot-roguelite github repository approach
 ![Pasted image 20231102172601](https://github.com/vorlac/godot-roguelite/assets/24245302/9a89030e-32f6-416a-9370-9ba4744fee9b)
-This approach may preserve the existing submodules located in the `/extern` folder.
+This approach may preserve the existing submodules located in the `/extern` folder. (you'll still have to [update them](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) eventually though)
 If you just want to mess around with the roguelite project and don't want to make it into your own project, this is likely quickest way.
 
 If you want to make your own project based on this template, you can still follow some of the steps from manual copy to adapt it into your own project.
@@ -29,3 +29,5 @@ Or you'll get errors when CMake reaches the submodule segments of `godot-dev-con
 Note you can change the version for each repo.
 
 6. Go to `/project/` and locate the `.gdextension` file (which should be the one that's been copied from godot-roguelite). Change it's name to the same as the one you set in step 2. Also open the file and change the name of the library for each path to your step 2 name (case sensitive).
+
+Note: the submodules and the project itself most likely will require [updating](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) in concordance with newer godot versions.
