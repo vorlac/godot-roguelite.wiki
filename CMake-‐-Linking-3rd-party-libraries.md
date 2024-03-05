@@ -59,7 +59,7 @@ If the library also uses CMake as it's own build system, you can try adding it a
    note that the path is relative for this example so you should run this command from the root path for your project).
 2. Run the following command for initializing the submodule and fetching the repo code to populate the directory: 
 
-```git submodule update --init --recursive```
+   ```git submodule update --init --recursive```
 
 3. Add 
 
