@@ -41,4 +41,4 @@ Note you can change the version for each repo.
 
 8. Clear all contents in `project/`, except for the previously custom named `.gdextension` file, and start your own godot project inside this folder.
 
-Note: the submodules and the project itself most likely will require [updating](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) in concordance with newer godot versions if desired.
+Note: the submodules and the project itself most likely will require [updating](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) further on, in concordance with newer godot versions if desired.
