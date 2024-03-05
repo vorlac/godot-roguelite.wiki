@@ -6,10 +6,10 @@ There are two recommended approaches for this:
 This approach will allow you to create your own cloned repository based on riguelite, you can then pull and manage using git (or github desktop, sourcetree, fork... whatever your source control software of choice may be).
 
 Doing this may preserve the existing submodules located in the `/extern` folder. (you'll still have to [update them](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) eventually though)
-If you just want to mess around with the roguelite project and don't want to make it into your own project, this is likely quickest way.
 
-If you want to make your own project based on this template, you can still follow some of the steps from manual copy to adapt it into your own project, specified below.
+Then you can follow some of steps 2, 3 & 6 from manual copy to adapt it into your own project, specified below.
 # Manually copy each component into your own project approach (recommended)
+This approach envolves taking a look at this repository, looking at downloaded zip contents from this repo, or looking at a cloned repository from roguelite (from the previous approach), to build our own project while changing some key elements from roguelite. For only adapting a cloned repository ignore steps 1, 4 & 5.
 
 It is recommended that you get to understand a bare minimum on what each file is doing and how it actually works, and also what each directory is for.
 Check out the [root folder setup](https://github.com/vorlac/godot-roguelite/wiki/Folder-hierarchy-and-root-folder-key-files) since it contains the most essential distribution of elements for the godot-roguelite gdextension project approach.
