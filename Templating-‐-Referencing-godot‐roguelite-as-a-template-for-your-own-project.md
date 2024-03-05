@@ -9,7 +9,7 @@ sourcetree, fork... whatever your source control software of choice may be).
 
 Doing this may preserve the existing submodules located in the `/extern` folder. you'll still have to [update them](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) eventually though.
 
-Then you can follow steps 2, 3 & 6 from the following manual copy guide to adapt it into your own project.
+Then you can follow steps 2, 3, 6, 7 & 8 from the following manual copy guide to adapt it into your own project.
 # Manually copy or generate each component into your own project approach (recommended)
 This approach envolves taking a look at this repository, looking at downloaded zip contents from this repo, or looking at a cloned repository from roguelite (from the previous approach), to build our own project while changing some key elements from roguelite. For only adapting a cloned repository ignore steps 1, 4 & 5.
 
@@ -36,5 +36,9 @@ Or you'll get errors when CMake reaches the submodule segments of `godot-dev-con
 Note you can change the version for each repo.
 
 6. Go to `/project/` and locate the `.gdextension` file (which should be the one that's been copied from godot-roguelite). Change it's name to the same as the one you set in step 2. Also open the file and change the name of the library for each path to your step 2 name (case sensitive).
+
+7. Clear the contents of `src/` you are not interested in.
+
+8. Clear all contents in `project/`, except for the previously custom named `.gdextension` file, and start your own godot project inside this folder.
 
 Note: the submodules and the project itself most likely will require [updating](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) in concordance with newer godot versions if desired.
