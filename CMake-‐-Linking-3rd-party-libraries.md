@@ -5,8 +5,7 @@ vcpkg who's dependencies and installation are all completely managed by the [CMa
 Once we find and define a library through vcpkg in CMake, we then include it in `target_link_libraries` by pointing to it's declaration.
 
 Important: Libraries also must be defined by their name in [vcpkg.json](https://github.com/vorlac/godot-roguelite/blob/main/vcpkg.json)'s "dependencies" entry. Check the libraries supported by vcpkg [here](https://vcpkg.link/browse/all).
-
-**Relevant vcpkg CMakeLists.txt lines:**
+## Relevant vcpkg CMakeLists.txt lines:
 
 Run the vcpkg initializer:
 ```include(vcpkg-init)```
@@ -30,11 +29,11 @@ target_link_libraries(${PROJECT_NAME}
 ```
 
 **PUBLIC:** Would mean that other targets could access functionality from those libraries as well.
+
 **PRIVATE:** Means just it's scoped to that binary and nothing else
 
 If you're only building one thing and there aren't libraries that could depend on others mixed in you can tend to just make everything private.
-
-IDENTIFIERS:
+## IDENTIFIERS:
 `godot::cpp` [CMakeLists.txt]([https://github.com/godotengine/godot-cpp/blob/0a6a19e33bb75d9f6f23adf16b4e695d009b0fc6/CMakeLists.txt#L142](https://github.com/godotengine/godot-cpp/blob/0a6a19e33bb75d9f6f23adf16b4e695d009b0fc6/CMakeLists.txt#L142 "https://github.com/godotengine/godot-cpp/blob/0a6a19e33bb75d9f6f23adf16b4e695d009b0fc6/CMakeLists.txt#L142"))
 `fmt::fmt` [Usage](https://fmt.dev/latest/usage.html#usage-with-cmake) [CMakeLists.txt](https://github.com/fmtlib/fmt/blob/6b0082e6c799c42c41596c008b2891fb6b786143/CMakeLists.txt#L288C3-L288C3)
 `fmt::fmt-header-only` [Usage](https://fmt.dev/latest/usage.html#usage-with-cmake) [CMakeLists.txt](https://github.com/fmtlib/fmt/blob/6b0082e6c799c42c41596c008b2891fb6b786143/CMakeLists.txt#L340)
