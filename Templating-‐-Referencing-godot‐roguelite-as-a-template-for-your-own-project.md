@@ -4,9 +4,11 @@ There are two recommended approaches for this:
 # "Use this template > create new repository" button on the godot-roguelite github repository approach
 ![image](https://github.com/vorlac/godot-roguelite/assets/24245302/6a14c3d9-246c-473a-bd65-90f8acfec744)
 
-This approach will allow you to create your own cloned repository based on roguelite, you can then pull and manage using git (or github desktop, sourcetree, fork... whatever your source control software of choice may be).
+   This approach will allow you to create your own cloned repository based on roguelite, you can then pull and manage using git (or github desktop, 
+   sourcetree, fork... whatever your source control software of choice may be).
 
-Doing this may preserve the existing submodules located in the `/extern` folder. (you'll still have to [update them](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) eventually though)
+   Doing this may preserve the existing submodules located in the `/extern` folder. (you'll still have to [update them](https://github.com/vorlac/godot- 
+   roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) eventually though)
 
 Then you can follow some of steps 2, 3 & 6 from manual copy to adapt it into your own project, specified below.
 # Manually copy or generate each component into your own project approach (recommended)
