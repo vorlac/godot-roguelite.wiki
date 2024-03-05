@@ -68,4 +68,4 @@ If the library also uses CMake as it's own build system, you can try adding it a
    in your `CMakeLists.txt`
 4. Like with the vcpkg approach, don't forget to add the library with `target_link_libraries`
 # Further notes
-The godot-roguelite CMake setup for linking 3rd party libraries also enforces static linking whenever possible thanks to [vcpkg-init.cmake](https://github.com/vorlac/godot-roguelite/blob/4819affee22fd6bc5e5cc3557ad3a9f62b9f3263/cmake/vcpkg-init.cmake#L13)
+The godot-roguelite CMake setup for linking 3rd party libraries also enforces static linking whenever possible with vcpkg thanks to [vcpkg-init.cmake](https://github.com/vorlac/godot-roguelite/blob/4819affee22fd6bc5e5cc3557ad3a9f62b9f3263/cmake/vcpkg-init.cmake#L13)
