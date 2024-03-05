@@ -10,7 +10,7 @@ This gdextension project supports linux and windows. The linux development envir
 
 [CMake - System layout/setup](https://github.com/vorlac/godot-roguelite/wiki/CMake-%E2%80%90-System-layout-setup)
 
-[CMake - Linking libraries](https://github.com/vorlac/godot-roguelite/wiki/CMake-%E2%80%90-linking-libraries)
+[CMake - Linking 3rd party libraries](https://github.com/vorlac/godot-roguelite/wiki/CMake-%E2%80%90-Linking-3rd-party-libraries)
 
 [Folder hierarchy and root folder key files](https://github.com/vorlac/godot-roguelite/wiki/Folder-hierarchy-and-root-folder-key-files)
 
