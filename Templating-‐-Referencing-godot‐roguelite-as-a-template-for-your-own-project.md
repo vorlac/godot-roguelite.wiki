@@ -5,6 +5,7 @@ There are two approaches for this:
 ![Pasted image 20231102172601](https://github.com/vorlac/godot-roguelite/assets/24245302/9a89030e-32f6-416a-9370-9ba4744fee9b)
 This approach may preserve the existing submodules located in the `/extern` folder.
 If you just want to mess around with the roguelite project and don't want to make it into your own project, this is likely quickest way.
+
 If you want to make your own project based on this template, you can still follow some of the steps from manual copy to adapt it into your own project.
 # Manually copy each component into your own project approach (recommended)
 
