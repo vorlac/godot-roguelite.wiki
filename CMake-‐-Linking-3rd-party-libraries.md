@@ -50,15 +50,18 @@ If the library also uses CMake as it's own build system, you can try adding it a
 1. Running the following command. If you want to keep things tidy, point to the roguelite `extern` folder as location for it:
 
    ```git submodule add <repo url> extern/libraryname``` 
+   
    If you want a specific branch from the library run:
 
    ```git submodule add -b <branch name> <repo url> extern/libraryname```
+   
    note that the path is relative for this example so you should run this command from the root path for your project).
 2. Run the following command for initializing the submodule and fetching the repo code to populate the directory: 
 ```git submodule update --init --recursive```
 3. Add 
 
    ```add_subdirectory(${CMAKE_CURRENT_SOURCE_DIR}/extern/libraryname)``` 
+   
    in your `CMakeLists.txt`
 4. Like with the vcpkg approach, don't forget to add the library with `target_link_libraries`
 # Further notes
