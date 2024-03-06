@@ -17,6 +17,9 @@ This approach envolves taking a look at this repository, looking at downloaded z
    It is recommended that you check out the [root folder setup](https://github.com/vorlac/godot-roguelite/wiki/Folder-hierarchy-and-root-folder-key-files) since it will help you map out where everything goes in the file 
    system for the godot-roguelite project.
 
+   Exclude the following files and folders if present in your copy of roguelite, from your setup: `.github` `.out` `.vs` `.vscode` & `/extern` (this last 
+   one will automatically generate itself during steps 3, 4 & 5)
+
 2. Install git or some source control software that works with git (github desktop, sourcetree, fork...), make your project's root folder a git repository using `git init` or through your source control software. The result should be an invisible `.git` file in your project's root folder.
 
 3. Run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
