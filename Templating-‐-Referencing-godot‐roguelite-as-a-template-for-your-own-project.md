@@ -1,5 +1,3 @@
-[Dependency installation](https://github.com/vorlac/godot-roguelite/wiki/Windows-10-%E2%80%90-How-to-install-all-of-the-required-dependencies) is required for both the default roguelite and a templated setup to work.
-
 You may want to reference and or use all/some of the setups included in the godot-roguelite project for your own project.
 
 There are two recommended approaches for this:
