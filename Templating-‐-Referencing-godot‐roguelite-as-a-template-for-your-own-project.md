@@ -18,11 +18,11 @@ This approach envolves taking a look at this repository, looking at downloaded z
    It is recommended that you check out the [root folder setup](https://github.com/vorlac/godot-roguelite/wiki/Folder-hierarchy-and-root-folder-key-files) since it will help you map out where everything goes in the file 
    system for the godot-roguelite project.
 
-2. Open CMakeLists.txt and change "roguelite" in line 3 to your own project's name:
+2. Open `vcpkg.json` and change the name entry to your own project's name. Make sure it's lowercase alphanumeric + hyphens and not reserved. (same case sensitive name as in step 3 is recommended for consistency's sake)
+
+3. Open CMakeLists.txt and change "roguelite" in line 3 to your own project's name:
 `set(GDEXTENSION_LIB_NAME roguelite)`
 This will also be the name with which the gdextension .dll will be built.
-
-3. Open `vcpkg.json` and change the name entry to your own project's name. Make sure it's lowercase alphanumeric + hyphens and not reserved. (same case sensitive name as in step 2 is recommended for consistency's sake)
 
 4. Run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
 Or you'll get errors when CMake reaches the first lines of `vcpkg-init.cmake`. CMake doesn't create this submodule and expects you to add it manually.
