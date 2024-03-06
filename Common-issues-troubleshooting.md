@@ -1,6 +1,6 @@
 # Header files can't be reached (includes red underline):
 Symptoms may include intellisense failing to detect classes and/or plainly unreachable classes (noticed in errors when building).
-This issue may occur while creating a [custom templated project](https://github.com/vorlac/godot-roguelite/wiki/Templating-%E2%80%90-Referencing-godot%E2%80%90roguelite-as-a-template-for-your-own-project) or just moving/messing around with the original godot-roguelite repo.
+This issue may occur while creating a [custom templated project](https://github.com/vorlac/godot-roguelite/wiki/Templating-%E2%80%90-godot%E2%80%90roguelite-as-a-template-for-your-own-project) or just moving/messing around with the original godot-roguelite repo.
 
 ## Solution 1:
 `Project > Delete Cache and Reconfigure`
