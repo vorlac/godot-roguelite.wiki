@@ -15,8 +15,8 @@ This approach envolves taking a look at this repository, looking at downloaded z
 
 1. Copy the godot-roguelite root folder setup by copying each directory and each file in from godot-roguelite root folder to your own root folder (you'd likely want to also consider making your folder a git repository).
 
-   It is recommended that you check out the [root folder setup](https://github.com/vorlac/godot-roguelite/wiki/Folder-hierarchy-and-root-folder-key-
-   files) since it will help you map out where everything goes in the file system for the godot-roguelite project.
+   It is recommended that you check out the [root folder setup](https://github.com/vorlac/godot-roguelite/wiki/Folder-hierarchy-and-root-folder-key-files) since it will help you map out where everything goes in the file 
+   system for the godot-roguelite project.
 
 2. Open CMakeLists.txt and change "roguelite" in line 3 to your own project's name:
 `set(GDEXTENSION_LIB_NAME roguelite)`
