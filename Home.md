@@ -14,7 +14,7 @@ This gdextension project supports linux and windows. The linux development envir
 
 [Folder hierarchy and root folder key files](https://github.com/vorlac/godot-roguelite/wiki/Folder-hierarchy-and-root-folder-key-files)
 
-[Templating - Referencing godot‐roguelite as a template for your own project](https://github.com/vorlac/godot-roguelite/wiki/Templating-%E2%80%90-Referencing-godot%E2%80%90roguelite-as-a-template-for-your-own-project)
+[Templating - Referencing godot‐roguelite as a template for your own project](https://github.com/vorlac/godot-roguelite/wiki/Templating-%E2%80%90-godot%E2%80%90roguelite-as-a-template-for-your-own-project)
 
 [Updating an installed setup to newer godot versions (godot-roguelite & custom template)](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template))
 
