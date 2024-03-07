@@ -11,7 +11,7 @@ Alternatively you can simply download the project as a `.zip` file, you can late
 
 ![image](https://github.com/vorlac/godot-roguelite/assets/24245302/3e00deed-bfed-4f3f-9027-292874172be3)
 
-You can also just clone the project itself using git/version control of choice, this is usually better if you just intend to check the roguelite project and contribute to it (which isn't the focus of this article).
+You can also just clone the project itself using git/your version control software of choice, this is usually better if you just intend to check the roguelite project and contribute to it (which isn't the focus of this article).
 
 Creating a template and pulling it, or downloading the project `.zip` file may preserve the existing submodules located in the `/extern` folder, if so, you'll still have to [update them](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) eventually though.
 
