@@ -15,7 +15,7 @@ You can also just clone the project itself using git/your version control softwa
 
 Creating a template and pulling it, or downloading the project `.zip` file may preserve the existing submodules located in the `/extern` folder, if so, you'll still have to [update them](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) eventually though.
 
-You can confirm if the [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) are preserved using `git submodule status` in the extern folder (unless you deleted it, in which case they are automatically removed). If they're not preserved, steps 3 & 4 will fix that for you further on.
+You can confirm if the [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) are preserved using `git submodule status`. If they're not preserved, steps 3 & 4 will fix that for you further on.
 
 *A proven efficient way to make your own project from roguelite is downloading the `.zip`, extracting it right where you want it, and adapting it from there as the following steps show.*
 
