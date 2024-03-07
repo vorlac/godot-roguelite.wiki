@@ -27,9 +27,10 @@ You can also just clone the project itself using git/your version control softwa
 3. Run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
 Or you'll get errors when CMake reaches the first lines of `vcpkg-init.cmake`. CMake doesn't create this submodule and expects you to add it manually.
 
-If you've created a template and pulled it, or downloaded the project `.zip` file the roguelite submodules may have been preserved.
+   If you've created a template and pulled it, or downloaded the project `.zip` file the roguelite submodules may have been preserved.
 
-You can confirm any existing [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) using `git submodule status`. If they're not preserved, steps 3 & 4 will fix that for you further on.
+   You can confirm any existing [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) using `git submodule status`. If they're not preserved, 
+   steps 3 & 4 will fix that for you further on.
 
 4. Run: `git submodule add -b 4.2 https://github.com/godotengine/godot-cpp extern/godot-cpp`
 and: `git submodule add -b 4.2 https://github.com/godotengine/godot extern/godot-engine`
