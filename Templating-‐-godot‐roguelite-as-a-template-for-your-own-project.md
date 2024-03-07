@@ -41,7 +41,7 @@ You can also just clone the project itself using git/your version control softwa
 
    Note: you can change the version for each repo.
 
-5. In a `project/` folder locate/add the `.gdextension` file (which should be the one that's been copied from godot-roguelite). Set it's name to your project's name, you might want to consider that name being the same as in the following following steps for consistency's sake. Also open the file and change the name of the library for each path to that same name (case sensitive).
+5. In a `project/` folder locate/add the `.gdextension` file (which should be the one that's been copied from godot-roguelite). Set it's name to your project's name, you might want to consider that name being the same as in steps 9 & 10 for consistency's sake. Also open the file and change the name of the library for each path to that same name (case sensitive).
 
 7. Clear all contents in `project/`, except for the previously custom named `.gdextension` file, and start your own godot project inside this folder.
 
