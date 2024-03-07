@@ -17,7 +17,7 @@ Creating a template and pulling it, or downloading the project `.zip` file may p
 
 You can confirm if the [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) are preserved using `git submodule status` in the extern folder (unless you deleted it, in which case they are automatically removed). If they're not preserved, steps 3 & 4 will fix that for you further on.
 
-*Note: A proven efficient way to make your own project from roguelite is downloading the `.zip` and adapting it from there as the following steps show. However, make sure you don't move the extracted folder you'll use for your own project, after tweaking or you'll have to reconfigure the repository in this folder and submodules, as explained further on the steps.*
+*A proven efficient way to make your own project from roguelite is downloading the `.zip`, extracting it, and adapting it from there as the following steps show.*
 
 The steps will include [generating/adapting] tags which mark how likely necesary the step is depending the approach you are taking:
 
@@ -50,4 +50,6 @@ Note you can change the version for each repo.
 `set(GDEXTENSION_LIB_NAME roguelite)`
 This will also be the name with which the gdextension .dll will be built.
 
-*Note: the submodules and the project itself most likely will require [updating](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) further on for newer godot versions if desired.*
+*If you for any reason move a "roguelite based folder" after tweaking it as described in the following steps, you'll have to reconfigure the git repository in it, and submodules, as explained further on the steps.*
+
+*The submodules and the project itself most likely will require [updating](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) further on for newer godot versions if desired.*
