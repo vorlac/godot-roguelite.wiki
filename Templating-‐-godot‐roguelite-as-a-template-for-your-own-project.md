@@ -13,40 +13,38 @@ Alternatively you can simply download the project as a `.zip` file, you can late
 
 You can also just clone the project itself using git/your version control software of choice, this is usually better if you just intend to check the roguelite project and contribute to it (which isn't the focus of this article).
 
-Creating a template and pulling it, or downloading the project `.zip` file may preserve the existing submodules located in the `/extern` folder, if so, you'll still have to [update them](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) eventually though.
-
-You can confirm if the [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) are preserved using `git submodule status`. If they're not preserved, steps 3 & 4 will fix that for you further on.
-
 *A proven efficient way to make your own project from roguelite is downloading the `.zip`, extracting it right where you want it, and adapting it from there as the following steps show.*
 
-The steps will include [generating/adapting] tags which mark how likely necesary the step is depending the approach you are taking:
-
-1. [generating] Copy the godot-roguelite root folder setup by copying each directory and each file in from godot-roguelite root folder to your own root folder for your project.
+1. Copy the godot-roguelite root folder setup by copying each directory and each file in from godot-roguelite root folder to your own root folder for your project.
 
    It is recommended that you check out the [root folder setup](https://github.com/vorlac/godot-roguelite/wiki/Folder-hierarchy-and-root-folder-key-files) since it will help you map out where everything goes in the file 
    system for the godot-roguelite project.
 
-2. [generating/adapting] Exclude any of the following preexisting files and folders if present in your copy of roguelite, from your setup: `.github` `.out` `.vs` `.vscode` & `/extern` (this last one will automatically generate itself if the 3 base submodules are set up, if not, steps 3 & 4 should get that sorted).
+2. Exclude any of the following preexisting files and folders if present in your copy of roguelite, from your setup: `.github` `.out` `.vs` `.vscode` & `/extern` (this last one will automatically generate itself if the 3 base submodules are set up, if not, steps 3 & 4 should get that sorted).
 
-2. [generating/adapting] Install git or some source control software that works with git (github desktop, sourcetree, fork...), make your project's root folder your own git repository using `git init` or through your source control software. The result should be an invisible `.git` file in your project's root folder.
+2. Install git or some source control software that works with git (github desktop, sourcetree, fork...), make your project's root folder your own git repository using `git init` or through your source control software. The result should be an invisible `.git` file in your project's root folder.
 
-3. [generating] Run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
+3. Run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
 Or you'll get errors when CMake reaches the first lines of `vcpkg-init.cmake`. CMake doesn't create this submodule and expects you to add it manually.
 
-4. [generating] Run: `git submodule add -b 4.2 https://github.com/godotengine/godot-cpp extern/godot-cpp`
+If you've created a template and pulled it, or downloaded the project `.zip` file the roguelite submodules may have been preserved.
+
+You can confirm any existing [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) using `git submodule status`. If they're not preserved, steps 3 & 4 will fix that for you further on.
+
+4. Run: `git submodule add -b 4.2 https://github.com/godotengine/godot-cpp extern/godot-cpp`
 and: `git submodule add -b 4.2 https://github.com/godotengine/godot extern/godot-engine`
 Or you'll get errors when CMake reaches the submodule segments of `godot-dev-configuration.cmake`. CMake doesn't create this submodule and expects you to add it manually.
 Note you can change the version for each repo.
 
-5. [generating/adapting] Go to `/project/` and locate/add the `.gdextension` file (which should be the one that's been copied from godot-roguelite). Set it's name to the same as the one you set in step 2. Also open the file and change the name of the library for each path to your step 2 name (case sensitive).
+5. Go to `/project/` and locate/add the `.gdextension` file (which should be the one that's been copied from godot-roguelite). Set it's name to the same as the one you set in step 2. Also open the file and change the name of the library for each path to your step 2 name (case sensitive).
 
-6. [generating/adapting] Clear the contents of `src/` you are not interested in, keep in mind the original roguelite project has some nifty code in there I'd recommend checking out if you're interested in learning some basic godot API usage for C++.
+6. Clear the contents of `src/` you are not interested in, keep in mind the original roguelite project has some nifty code in there I'd recommend checking out if you're interested in learning some basic godot API usage for C++.
 
-7. [generating/adapting] Clear all contents in `project/`, except for the previously custom named `.gdextension` file, and start your own godot project inside this folder.
+7. Clear all contents in `project/`, except for the previously custom named `.gdextension` file, and start your own godot project inside this folder.
 
-8. [generating/adapting] Open/add `vcpkg.json` and change the name entry to your own project's name. Make sure it's lowercase alphanumeric + hyphens and not reserved. (same case sensitive name as in step 3 is recommended for consistency's sake)
+8. Open/add `vcpkg.json` and change the name entry to your own project's name. Make sure it's lowercase alphanumeric + hyphens and not reserved. (same case sensitive name as in step 3 is recommended for consistency's sake)
 
-9. [generating/adapting] Open/add CMakeLists.txt and change "roguelite" in line 3 to your own project's name:
+9. Open/add CMakeLists.txt and change "roguelite" in line 3 to your own project's name:
 `set(GDEXTENSION_LIB_NAME roguelite)`
 This will also be the name with which the gdextension .dll will be built.
 
