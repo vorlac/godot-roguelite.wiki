@@ -41,15 +41,17 @@ You can also just clone the project itself using git/your version control softwa
 
    Note: you can change the version for each repo.
 
-5. In a `project/` folder locate/add the `.gdextension` file (which should be the one that's been copied from godot-roguelite). Set it's name to your project's name, you might want to consider that name being the same as in steps 9 & 10 for consistency's sake. Also open the file and change the name of the library for each path to that same name (case sensitive).
+5. Write down an internal name to use in various parts of your project's setup, make sure it's lowercase alphanumeric + hyphens and not reserved by vcpkg, this will avoid issues (specially with vcpkg) further down the line.
+
+6. In a `project/` folder locate/add the `.gdextension` file (which should be the one that's been copied from godot-roguelite). Set it's name step 5 name. Also open the file and change the name of the library for each path to step 5 name.
 
 7. Clear all contents in `project/`, except for the previously custom named `.gdextension` file, and start your own godot project inside this folder.
 
-6. In a `src/` folder, add/preserve any source code you're interested in initially, the original roguelite project has some good code that is recommended for checking out if you're interested in learning some basic godot API usage for C++. You can later open the `src/` folder from your IDE.
+8. In a `src/` folder, add/preserve any source code you're interested in initially, the original roguelite project has some good code that is recommended for checking out if you're interested in learning some basic godot API usage for C++. You can later open the `src/` folder from your IDE.
 
-8. Open/add `vcpkg.json` and change the name entry to your own project's name. Make sure it's lowercase alphanumeric + hyphens and not reserved. (same case sensitive name as in step 3 is recommended for consistency's sake)
+9. Open/add `vcpkg.json` and change the name entry to step 5 name.
 
-9. Open/add CMakeLists.txt and change "roguelite" in line 3 to your own project's name:
+10. Open/add CMakeLists.txt and change "roguelite" in line 3 to step 5 name:
 `set(GDEXTENSION_LIB_NAME roguelite)`
 This will also be the name with which the gdextension .dll will be built.
 
