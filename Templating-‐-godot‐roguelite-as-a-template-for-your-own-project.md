@@ -24,7 +24,9 @@ You can also just clone the project itself using git/your version control softwa
 
 2. Install git or some source control software that works with git (github desktop, sourcetree, fork...), make your project's root folder your own git repository using `git init` or through your source control software. The result should be a hidden `.git` file in your project's root folder.
 
-3. Make sure you have the vcpkg submodule set up, run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
+3. Make sure you have the vcpkg submodule set up, 
+   
+   run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
 
    If you've created a template and pulled it, or downloaded the project `.zip` file the roguelite submodules may have been preserved.
 
