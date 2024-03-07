@@ -33,6 +33,7 @@ Or you'll get errors when CMake reaches the first lines of `vcpkg-init.cmake`. C
    steps 3 & 4 will fix that for you further on.
 
 4. Run: `git submodule add -b 4.2 https://github.com/godotengine/godot-cpp extern/godot-cpp`
+   
    and: `git submodule add -b 4.2 https://github.com/godotengine/godot extern/godot-engine`
 
    Note: you can change the version for each repo.
