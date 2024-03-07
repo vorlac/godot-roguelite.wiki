@@ -22,7 +22,7 @@ You can also just clone the project itself using git/your version control softwa
 
 2. Exclude any of the following preexisting files and folders if present in your copy of roguelite, from your setup: `.github` & `.out`
 
-2. Install git or some source control software that works with git (github desktop, sourcetree, fork...), make your project's root folder your own git repository using `git init` or through your source control software. The result should be an invisible `.git` file in your project's root folder.
+2. Install git or some source control software that works with git (github desktop, sourcetree, fork...), make your project's root folder your own git repository using `git init` or through your source control software. The result should be a hidden `.git` file in your project's root folder.
 
 3. Make sure you have the vcpkg submodule set up, run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
 
