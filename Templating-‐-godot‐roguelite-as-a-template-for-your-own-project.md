@@ -31,7 +31,9 @@ You can also just clone the project itself using git/your version control softwa
    You can confirm any existing [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) using `git submodule status`. If they're not preserved, 
    steps 3 & 4 will fix that for you further on.
 
-4. Make sure you have the godot-cpp and godot submodules set up, run: `git submodule add -b 4.2 https://github.com/godotengine/godot-cpp extern/godot-cpp`
+4. Make sure you have the godot-cpp and godot submodules set up,
+
+   run: `git submodule add -b 4.2 https://github.com/godotengine/godot-cpp extern/godot-cpp`
    
    and: `git submodule add -b 4.2 https://github.com/godotengine/godot extern/godot-engine`
 
