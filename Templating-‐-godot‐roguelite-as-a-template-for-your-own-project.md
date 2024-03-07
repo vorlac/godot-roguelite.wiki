@@ -50,6 +50,6 @@ Note you can change the version for each repo.
 `set(GDEXTENSION_LIB_NAME roguelite)`
 This will also be the name with which the gdextension .dll will be built.
 
-*If you for any reason move a "roguelite based folder" after tweaking it as described in the following steps, you may have to review the previous steps in order to still get it working*
+*If you for any reason move a "roguelite based folder" after tweaking it as described in the previous steps, you may have to review the steps in order for the project to work properly.*
 
 *The submodules and the project itself most likely will require [updating](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) further on for newer godot versions if desired.*
