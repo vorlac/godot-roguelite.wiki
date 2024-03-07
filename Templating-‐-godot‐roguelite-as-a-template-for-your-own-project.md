@@ -34,8 +34,8 @@ Or you'll get errors when CMake reaches the first lines of `vcpkg-init.cmake`. C
 
 4. Run: `git submodule add -b 4.2 https://github.com/godotengine/godot-cpp extern/godot-cpp`
 and: `git submodule add -b 4.2 https://github.com/godotengine/godot extern/godot-engine`
-Or you'll get errors when CMake reaches the submodule segments of `godot-dev-configuration.cmake`. CMake doesn't create this submodule and expects you to add it manually.
-Note you can change the version for each repo.
+
+Note: you can change the version for each repo.
 
 5. Go to `/project/` and locate/add the `.gdextension` file (which should be the one that's been copied from godot-roguelite). Set it's name to the same as the one you set in step 2. Also open the file and change the name of the library for each path to your step 2 name (case sensitive).
 
