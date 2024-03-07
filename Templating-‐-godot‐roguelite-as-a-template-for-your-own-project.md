@@ -28,8 +28,8 @@ You can also just clone the project itself using git/your version control softwa
    
    If you've created a template and pulled it, or downloaded the project `.zip` file the roguelite submodules may have been preserved.
 
-   You can confirm any existing [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) using `git submodule status`. If not, run the command 
-   in this step and step 4:
+   You can confirm any existing [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) using `git submodule status`. If no submodules are 
+   setup, run the command in this step and step 4:
 
    run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
 
