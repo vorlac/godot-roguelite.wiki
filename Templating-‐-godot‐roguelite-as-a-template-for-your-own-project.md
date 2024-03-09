@@ -13,6 +13,8 @@ Alternatively you can simply download the project as a `.zip` file, you can late
 
 You can also just clone the project itself using git/your version control software of choice, and adapt it, contribute to it, or make a local copy of it and work from there.
 
+*The installation and use of Git Bash is recommended for quickly running git commands from a directory without having to run commands relatively or move to the adequate directory manually with the standard command prompt.*
+
 1. Follow the godot-roguelite root folder setup by having each directory and each file in from godot-roguelite root folder in your own root folder for your project.
 
    It is recommended that you check out the [root folder setup](https://github.com/vorlac/godot-roguelite/wiki/Folder-hierarchy-and-root-folder-key-files) since it will help you map out where everything goes in the file 
@@ -41,11 +43,11 @@ You can also just clone the project itself using git/your version control softwa
 
 5. Write down an internal name to use in various parts of your project's setup, make sure it's lowercase alphanumeric + hyphens and not reserved by vcpkg, this will avoid issues (specially with vcpkg) further down the line.
 
-6. In a `project/` folder locate/add the `.gdextension` file (which should be the one that's been copied from godot-roguelite). Set it's name step 5 name. Also open the file and change the name of the library for each path to step 5 name.
+6. In `project/` folder locate/add the `.gdextension` file (which should be the one that's been copied from godot-roguelite). Set it's name step 5 name. Also open the file and change the name of the library for each path to step 5 name.
 
 7. Clear all contents in `project/`, except for the previously custom named `.gdextension` file, and start your own godot project inside this folder.
 
-8. In a `src/` folder, add/preserve any source code you're interested in initially, the original roguelite project has some good code that is recommended for checking out if you're interested in learning some basic godot API usage for C++. You can later open the `src/` folder from your IDE.
+8. In `src/` folder, add/preserve any source code you're interested in initially, the original roguelite project has some good code that is recommended for checking out if you're interested in learning some basic godot API usage for C++. You can later open the `src/` folder from your IDE.
 
 9. Open/add `vcpkg.json` and change the name entry to step 5 name.
 
