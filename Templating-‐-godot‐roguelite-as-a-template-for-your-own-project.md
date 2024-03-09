@@ -11,9 +11,7 @@ Alternatively you can simply download the project as a `.zip` file, you can late
 
 ![image](https://github.com/vorlac/godot-roguelite/assets/24245302/3e00deed-bfed-4f3f-9027-292874172be3)
 
-You can also just clone the project itself using git/your version control software of choice, this is usually better if you just intend to check the roguelite project and contribute to it (which isn't the focus of this article).
-
-*A proven efficient way to make your own project from roguelite is downloading the `.zip`, extracting it right where you want it, and adapting it from there as the following steps show.*
+You can also just clone the project itself using git/your version control software of choice, and adapt it, contribute to it, or make a local copy of it and work from there.
 
 1. Follow the godot-roguelite root folder setup by having each directory and each file in from godot-roguelite root folder in your own root folder for your project.
 
