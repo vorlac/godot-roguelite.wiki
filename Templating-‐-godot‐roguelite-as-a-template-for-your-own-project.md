@@ -69,6 +69,8 @@ You can also just clone the project itself using git/your version control softwa
 `set(GDEXTENSION_LIB_NAME roguelite)`
 This will also be the name with which the gdextension .dll will be built.
 
+After completing these steps you can proceed with checking if your IDE can properly open your source and reach godot's classes (if u'r using VS Community, opening from folder is suggested versus creating a project). Check out other tutorials in this wiki for further steps.
+
 *Moving "roguelite based setup" can cause the project to stop working. It's likely classes would then stop being reachable, if so, it's quite likely you'll have to review the previous steps (specially submodule setup) or start from scratch.*
 
 *Luckily you can easily move/copy around your `/src` and `/project` contents to any new setup.*
