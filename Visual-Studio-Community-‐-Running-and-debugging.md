@@ -16,3 +16,5 @@ You can place breakpoints and the code flow will pause on them mid through execu
 ![Pasted image 20231102182450](https://github.com/vorlac/godot-roguelite/assets/24245302/1a6a0c00-08a1-4312-892e-0df32ab70ea1)
 
 If you are attempting to replicate this debugging setup on your own project, make sure your .vs folder also contains godot-roguelite's `.vs/launch.vs.json` (custom launch command)
+
+*Note: It's fairly easy to tamper with the roguelite setup, so some users might feel the need to remove the godot engine submodule and building part from the CMake scripts (which is the heaviest part of the template), if this is you, you'll have to change the lines 6 and 24 from [custom vs launch command](https://github.com/vorlac/godot-roguelite/blob/174b4f7bcabcafa08b1ceb9932c359d51fc89544/.vs/launch.vs.json#L6), to point to a godot editor executable of the same version as your .dll*
