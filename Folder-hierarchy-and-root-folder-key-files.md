@@ -30,7 +30,7 @@ Contains all Godot project related files.
 # /src
 Contains the C++ source code for the gdextension library.
 # CMakeLists.txt
-This defines the procedure and configuration for when a build is executed in visual studio community.
+This defines the procedure and configuration for when a build is run from your compiler.
 
 More on: [CMake](https://github.com/vorlac/godot-roguelite/wiki/CMake-%E2%80%90-system-layout-setup).
 # CMakePresets.json
