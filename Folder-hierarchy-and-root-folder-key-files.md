@@ -3,7 +3,7 @@ orlac's godot-roguelite root folder structure as of 28-Oct-2023
 # .gdignore (optional)
 You can add an empty .gdignore file to your extension folder so that it isn't read by Godot (some contents can cause errors since they are automatically read by Godot).
 
-**Note:** An alternative (better) approach to using .gdignore is moving your project to a lower sup folder for the project: `/project`
+**Note:** An alternative (better) approach to using .gdignore is moving your project to a lower sub folder for the project: `/project`
 
 This way you'll have all your Godot project's files tidy, and won't need to use `.gdignore` to avoid Godot reading what it shouldn't.
 # .clang-format
