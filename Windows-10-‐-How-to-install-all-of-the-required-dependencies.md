@@ -21,7 +21,7 @@ also autoinstalls CLANG https://clang.llvm.org/ `clang --version`
 
 # godot-roguelite visual studio community addon dependencies
 
-Install any recent version of visual studio community, which will also provide you with "visual studio installer", open it and click the "Modify" button for your your version (eg VSC 2022).
+Install any recent version of visual studio community, which will also provide you with "visual studio installer", run it and click the "Modify" button for your your version (eg VSC 2022).
 
 Find and install the following components from either the Workloads tab, or on the Individual Components tab:
 
