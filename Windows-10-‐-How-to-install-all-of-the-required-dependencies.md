@@ -13,10 +13,10 @@ https://docs.chocolatey.org/en-us/choco/setup#install-with-cmd.exe
     - LLVM, install first result, it's a compiler: https://llvm.org/ `llvm-objdump --version` also autoinstalls LLDB, debugger https://lldb.llvm.org/
 also autoinstalls CLANG https://clang.llvm.org/ `clang --version`
     - Ninja, install first result, it's a build system. `ninja --version`
-    - CMake, install first result, build system generator. `cmake --version`
-        - Then set cmake's environment variable through cmd: `set PATH="C:\Program Files\CMake\bin";%PATH%`
+    - CMake, install first result, it's a build system generator.
+        - Then set cmake's environment variable through cmd: `set PATH="C:\Program Files\CMake\bin";%PATH%` `cmake --version`
 
-- Download Python from here: https://www.python.org/downloads/ (make sure you check the pip and environment variable toggles) `python --version`
+- Download Python from here: https://www.python.org/downloads/ (make sure you check the environment variable toggle and also install pip) `python --version` (environment variable application and command functionality may require restarting windows)
 - Run in cmd: `pip install scons` `scons --version`
 
 # godot-roguelite visual studio community addon dependencies
