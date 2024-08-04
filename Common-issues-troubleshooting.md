@@ -29,16 +29,6 @@ Change the debugger back and forth and let VS rest for a while each change.
 
 ![image](https://github.com/vorlac/godot-roguelite/assets/24245302/37f21cb3-d994-442f-a3c5-bad6939ef785)
 
-# Running the built godot-roguelite game shows godot logo and then crashes with error
-Error:
-```
-ERROR: validation check failed => condition: (file_access_success) at: rl::utils::resource::preload::scene<class rl::Level,class godot::PackedScene>::scene (C:\Users\dylan\Desktop\LocalRepos\godot-roguelite\src\util/scene.hpp:90)
-```
-
-Solution:
-	`src/util/scene.hpp`
-remove/comment line 88 to line 93
-
 # Cannot read .dll error
 Your godot editor version is likely not the same as the one you made the `.dll` build for.
 
