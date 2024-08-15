@@ -5,7 +5,7 @@ In such cases you will have to update your local copy of `godot-roguelite` (if y
 This procedure should allow you to cleanly stay up to date on your side (pulling the new godot-roguelite commits alone may be insufficient to get your setup fully working properly on a newer godot version):
 
 1. Open `.gitmodules` and change/make sure that the `godot-cpp` & `godot-engine` `branch` versions point to the new godot version.
-2. (may already be applied in godot-roguelite) Go to the `godot-engine` and `godot-cpp` module url paths, which should be where their submodules where generated, and run for each directory (you can use gitbash to run git commands in each directory or just change directory in a windows console): 
+2. (may already be applied in godot-roguelite) Go to the `godot-engine` and `godot-cpp` module url paths, which should be where their submodules where generated, and run for each directory (you can use gitbash to run git commands in each directory or just change directory in a console): 
 	1. `git checkout master`
 	2. `git pull`
 	3. `git checkout <NewBranchForVersionNumber>` eg: `git checkout 4.2`
