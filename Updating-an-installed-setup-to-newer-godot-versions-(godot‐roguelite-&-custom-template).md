@@ -1,6 +1,6 @@
 Eventually it may occur that godot updates, (roguelite should soon after, but if it doesn't, you can PR an update yourself). 
 
-In such cases you will have to update your local copy of `godot-roguelite` (if you pulled commits that update the godot version) or custom [templated setup](https://github.com/vorlac/godot-roguelite/wiki/Templating-%E2%80%90-Referencing-godot%E2%80%90roguelite-as-a-template-for-your-own-project). 
+In such cases you will have to update your local copy of `godot-roguelite` (if you pulled commits that update the godot version) or custom [templated setup](https://github.com/vorlac/godot-roguelite/wiki/Templating-%E2%80%90-godot%E2%80%90roguelite-as-a-template-for-your-own-project). 
 
 This procedure should allow you to cleanly stay up to date on your side (pulling the new godot-roguelite commits alone may be insufficient to get your setup fully working properly on a newer godot version):
 
