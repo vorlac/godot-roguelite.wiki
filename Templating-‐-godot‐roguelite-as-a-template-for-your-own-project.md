@@ -47,11 +47,11 @@ You can also just clone the project itself using git/your version control softwa
 
 8. Make sure you have the godot-cpp and godot submodules set up, to do this: 
 
-   From any folder in your repo run: `git submodule add -b <your project's godot version here> https://github.com/godotengine/godot-cpp extern/godot-cpp`
+   From any folder in your repo run: `git submodule add -b 4.3 https://github.com/godotengine/godot-cpp extern/godot-cpp`
    
-   and: `git submodule add -b <your project's godot version here> https://github.com/godotengine/godot extern/godot-engine`
+   and: `git submodule add -b 4.3 https://github.com/godotengine/godot extern/godot-engine`
 
-   Note: you can change the version for each repo.
+   Note: version 4.3 is just an example, make sure you use Godot version your project requires.
 
 9. Make sure your `.gitmodules` file only has the 3 entries for your 3 previously added submodules (for ease you can just assert the contents of the file are the same as [here](https://github.com/vorlac/godot-roguelite/blob/main/.gitmodules))
 
