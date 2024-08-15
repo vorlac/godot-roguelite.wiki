@@ -34,7 +34,7 @@ You can also just clone the project itself using git/your version control softwa
 
    and: `git rm --cached extern/godot-cpp -r`
 
-6. Go to `.git\modules\extern` and remove all folders within this folder.
+6. Go to `.git\modules\extern` and remove all folders within this folder. Then open `.git\config` file and remove submodule entries there.
 
 7. Make sure you have the vcpkg submodule set up, to do this: 
    
