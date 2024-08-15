@@ -34,9 +34,9 @@ You can also just clone the project itself using git/your version control softwa
 
    and: `git rm --cached extern/godot-cpp -r`
 
-6. Commit your changes with git or version control software of choice.
+6. Go to `.git\modules\extern` and remove all folders within this folder.
 
-7. Make sure you have the vcpkg submodule set up, 
+7. Make sure you have the vcpkg submodule set up, to do this: 
    
    If you've created a template and pulled it, or downloaded the project `.zip` file the roguelite submodules may have been preserved.
 
@@ -45,7 +45,7 @@ You can also just clone the project itself using git/your version control softwa
 
    From any folder in your repo run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
 
-8. Make sure you have the godot-cpp and godot submodules set up,
+8. Make sure you have the godot-cpp and godot submodules set up, to do this: 
 
    From any folder in your repo run: `git submodule add -b 4.2 https://github.com/godotengine/godot-cpp extern/godot-cpp`
    
