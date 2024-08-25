@@ -27,15 +27,15 @@ You can also just clone the project itself using git/your version control softwa
 
 4. Write down an internal name to use in various parts of your project's setup, make sure it's lowercase alphanumeric + hyphens and not reserved by vcpkg, this will avoid issues (specially with vcpkg) further down the line.
 
-5. In `project/` folder locate/add the `.gdextension` file (which should be the one that's been copied from godot-roguelite). Set it's name step 5 name. Also open the file and change the name of the library for each path to step 5 name.
+5. In `project/` folder locate/add the `.gdextension` file (which should be the one that's been copied from godot-roguelite). Set it's name step 4 name. Also open the file and change the name of the library for each path to step 4 name.
 
 6. Clear all contents in `project/`, except for the previously custom named `.gdextension` file, and start your own godot project inside this folder.
 
 7. In `src/` folder, add/preserve any source code you're interested in initially, the original roguelite project has some good code that is recommended for checking out if you're interested in learning some basic godot API usage for C++. You can later open the `src/` folder from your IDE.
 
-8. Open/add `vcpkg.json` and change the name entry to step 5 name.
+8. Open/add `vcpkg.json` and change the name entry to step 4 name.
 
-9. Open/add CMakeLists.txt and change "roguelite" in line 3 to step 5 name:
+9. Open/add CMakeLists.txt and change "roguelite" in line 3 to step 4 name:
 `set(GDEXTENSION_LIB_NAME roguelite)`
 This will also be the name with which the gdextension .dll will be built.
 
