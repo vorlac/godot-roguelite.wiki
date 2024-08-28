@@ -1,4 +1,4 @@
-Run a build from VS Community with: `Build > Build All` (you cah check the shortkey yourself since it may differ)
+Run a build from VS Community with: `Build > Build All` (you can check the shortkey yourself since it may differ)
 
 CMakeLists.txt should have configured the build for your compiler. The gdextension will be built as a .dll.
 
