@@ -1,9 +1,11 @@
 Notes based on:
 https://github.com/vorlac/godot-roguelite/wiki#cmake-configuration
 
+[CMake](https://cmake.org/features/) is a build system with many utilities. It can be used to handle dependencies and build flags during a C++ project's compilation.
+
 godot-roguelite project has heavy use of CMake for:
 - Submodule initializations: `extern/godot-engine`, `extern/godot-cpp`, and `extern/vcpkg`
-- Configuring vcpkg for quick use of 3rd dependencies for CMake.
+- Configuring vcpkg for quick use of 3rd dependencies through CMake.
 - Building the godot engine for better debugging. Better VS intellisense.
 - Build 3rd party libraries necessary for the gdextension.
 - Enforce static linking if possible.
