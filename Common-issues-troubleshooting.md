@@ -49,7 +49,7 @@ If you messed up, or think the submodules for your rogelite/roguelite templated 
 
    From any folder in your repo run: `git rm --cached extern/vcpkg -r`
 
-   and: `git rm --cached extern/godot -r`
+   and: `git rm --cached extern/godot-engine -r`
 
    and: `git rm --cached extern/godot-cpp -r`
 6. Go to `.git\modules\extern` and remove all folders within this folder. Then open `.git\config` file and remove submodule entries there.
