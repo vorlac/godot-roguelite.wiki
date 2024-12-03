@@ -43,7 +43,7 @@ Toggle the automatic CMake script modification off to avoid issues with this.
 # Problem with submodules.
 If you messed up, or think the submodules for your rogelite/roguelite templated project are messed up, you can follow these steps to reset them properly:
 
-1. Remove the `extern/` folder.
+1. Remove contents of `extern/` folder.
 2. Remove `.gitmodules` file contents.
 3. Remove preexisting submodules, let's start by doing this to reconfigure them from scratch.
 
@@ -53,7 +53,8 @@ If you messed up, or think the submodules for your rogelite/roguelite templated 
 
    and: `git rm --cached extern/godot-cpp -r`
 6. Go to `.git\modules\extern` and remove all folders within this folder. Then open `.git\config` file and remove submodule entries there.
-7. Make sure you have the vcpkg submodule set up, to do this: 
+7. Remove contents of `git\modules\extern`
+8. Make sure you have the vcpkg submodule set up, to do this: 
    
    If you've created a template and pulled it, or downloaded the project `.zip` file the roguelite submodules may have been preserved.
 
@@ -61,7 +62,7 @@ If you messed up, or think the submodules for your rogelite/roguelite templated 
    setup, run the command in this step and step 4:
 
    From any folder in your repo run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
-8. Make sure you have the godot-cpp and godot submodules set up, to do this: 
+9. Make sure you have the godot-cpp and godot submodules set up, to do this: 
 
    From any folder in your repo run: `git submodule add -b 4.3 https://github.com/godotengine/godot-cpp extern/godot-cpp`
    
@@ -69,4 +70,4 @@ If you messed up, or think the submodules for your rogelite/roguelite templated 
 
    Note: version 4.3 is just an example, make sure you use Godot version your project requires.
 
-9. Make sure your `.gitmodules` file only has the 3 entries for your 3 previously added submodules (for ease you can just assert the contents of the file are the same as [here](https://github.com/vorlac/godot-roguelite/blob/main/.gitmodules))
+10. Make sure your `.gitmodules` file only has the 3 entries for your 3 previously added submodules (for ease you can just assert the contents of the file are the same as [here](https://github.com/vorlac/godot-roguelite/blob/main/.gitmodules))
