@@ -15,7 +15,7 @@ You can also just clone the project itself using git/your version control softwa
 
 *The installation and use of Git Bash is recommended for quickly running git commands from a directory without having to run commands relatively or move to the adequate directory manually with the standard command prompt.*
 
-*If during the following process you encounter issues with the submodules, [read here](https://github.com/vorlac/godot-roguelite/wiki/Common-issues-troubleshooting#problem-with-submodules)*
+*The following process should be enough to get things working, but it's quite probable you could encounter issues with the 3 SUBMODULES which come with the roguelite pull, specially if you pull and duplicate or move the original roguelite folder somewhere else [read here](https://github.com/vorlac/godot-roguelite/wiki/Common-issues-troubleshooting#problem-with-submodules) for how to reset your submodules and get them properly setup*
 
 1. Follow the godot-roguelite root folder setup by having each directory and each file in from godot-roguelite root folder in your own root folder for your project.
 
@@ -41,8 +41,8 @@ This will also be the name with which the gdextension .dll will be built.
 
 After completing these steps you can proceed with checking if your IDE can properly open your source and reach godot's classes (if u'r using VS Community, opening from folder is suggested versus creating a project). Check out other tutorials in this wiki for further steps.
 
-*Moving "roguelite based setup" can cause the project to stop working. It's likely classes would then stop being reachable, if so, it's quite likely you'll have to review the previous steps (specially submodule setup) or start from scratch.*
+*Moving "roguelite based setup" can cause the project to stop working. If classes are unreachable it could simply require [one of these solutions](https://github.com/vorlac/godot-roguelite/wiki/Common-issues-troubleshooting#header-files-cant-be-reached-or-includes-red-underline) or [resetting the submodules](https://github.com/vorlac/godot-roguelite/wiki/Common-issues-troubleshooting#problem-with-submodules)*
 
-*Luckily you can easily move/copy around your `/src` and `/project` contents to any new setup.*
+*You can easily move/copy around your `/src` and `/project` contents to any new setup.*
 
 *The submodules and the project itself most likely will require [updating](https://github.com/vorlac/godot-roguelite/wiki/Updating-an-installed-setup-to-newer-godot-versions-(godot%E2%80%90roguelite-&-custom-template)) further on for newer godot versions if desired.*
