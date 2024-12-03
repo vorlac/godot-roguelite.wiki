@@ -52,9 +52,9 @@ If you messed up, or think the submodules for your rogelite/roguelite templated 
    and: `git rm --cached extern/godot-engine -r`
 
    and: `git rm --cached extern/godot-cpp -r`
-6. Go to `.git\modules\extern` and remove all folders within this folder. Then open `.git\config` file and remove submodule entries there.
-7. Remove contents of `git\modules\extern`
-8. Make sure you have the vcpkg submodule set up, to do this: 
+4. Open `.git\config` file and remove submodule entries there.
+5. Remove contents of `.git\modules\extern`
+6. Make sure you have the vcpkg submodule set up, to do this: 
    
    If you've created a template and pulled it, or downloaded the project `.zip` file the roguelite submodules may have been preserved.
 
@@ -62,7 +62,7 @@ If you messed up, or think the submodules for your rogelite/roguelite templated 
    setup, run the command in this step and step 4:
 
    From any folder in your repo run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
-9. Make sure you have the godot-cpp and godot submodules set up, to do this: 
+7. Make sure you have the godot-cpp and godot submodules set up, to do this: 
 
    From any folder in your repo run: `git submodule add -b 4.3 https://github.com/godotengine/godot-cpp extern/godot-cpp`
    
@@ -70,4 +70,4 @@ If you messed up, or think the submodules for your rogelite/roguelite templated 
 
    Note: version 4.3 is just an example, make sure you use Godot version your project requires.
 
-10. Make sure your `.gitmodules` file only has the 3 entries for your 3 previously added submodules (for ease you can just assert the contents of the file are the same as [here](https://github.com/vorlac/godot-roguelite/blob/main/.gitmodules))
+8. Make sure your `.gitmodules` file only has the 3 entries for your 3 previously added submodules (for ease you can just assert the contents of the file are the same as [here](https://github.com/vorlac/godot-roguelite/blob/main/.gitmodules))
