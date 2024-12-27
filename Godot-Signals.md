@@ -2,7 +2,7 @@
 `bind.hpp` is the main translation unit in charge of interfacing with the godot API for signaling.
 The following steps take you through roguelite's code, with the stated file where each code snippet can be found, and what it does.
 
-1. (`constants.hpp`) Define an event name as a string
+1. [constants.hpp](https://github.com/vorlac/godot-roguelite/blob/2a7f03075993fe766dbca9dda115c53f7cfffaa5/src/core/constants.hpp#L40) Define an event name as a string
 ```c++
 namespace event
 {
