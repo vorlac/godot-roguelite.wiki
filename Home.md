@@ -20,6 +20,9 @@ This gdextension project supports linux and windows. The linux development envir
 
 [Common issues/troubleshooting](https://github.com/vorlac/godot-roguelite/wiki/Common-issues-troubleshooting)
 
+# godot-cpp code guides:
+[Godot Signals](https://github.com/vorlac/godot-roguelite/wiki/Godot-Signals)
+
 # Orlac's quick overview:
 
 ## Install Dependencies
