@@ -96,7 +96,7 @@ signal<event::character_move>::connect<CharacterController>(m_character_controll
 	signal_callback(this, on_character_movement);
 ```
 
-[player_controller.cpp]() Signal emit:
+[player_controller.cpp](https://github.com/vorlac/godot-roguelite/blob/2a7f03075993fe766dbca9dda115c53f7cfffaa5/src/entity/controller/player_controller.cpp#L24) Signal emit:
 ```c++
 this->emit_signal(event::character_move, velocity, delta_time);
 ```
