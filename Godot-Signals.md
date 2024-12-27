@@ -64,7 +64,7 @@ In custom cases you are free to determine how you will reference the node with t
 The `signal_callback` part receives two arguments, the first is the class for the callback method (the method that will be called when the `emit_signal` function is called further on from `player_controller.cpp`), and the actual function name, in this case `on_character_shoot` which we defined in `character.cpp` on step 2 as `[[signal_slot]]`.
 
 6. [player_controller.cpp](https://github.com/vorlac/godot-roguelite/blob/2a7f03075993fe766dbca9dda115c53f7cfffaa5/src/entity/controller/player_controller.cpp#L17) You can now call `emit_signal`, This method has to be called from the same node where the binding for the signal being emitted was set in step 2. In this case the signal event is `event::character_move` and triggers all callbacks attached to the signal binding.
-```
+```c++
 this->emit_signal(event::character_shoot);
 ```
 
