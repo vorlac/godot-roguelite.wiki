@@ -3,7 +3,7 @@
 The following steps take you through roguelite's code, with the stated file where each code snippet can be found, and what it does.
 
 1. (`constants.hpp`) Define an event name as a string
-```
+```c++
     namespace event
     {
         constexpr inline auto character_shoot{ "character_shoot" };
@@ -11,7 +11,7 @@ The following steps take you through roguelite's code, with the stated file wher
 ```
 
 2. (`character_controller.cpp`) The following code adds a signal binding. Basically the place where functions can be inserted for being called when the signal is emitted.
-```
+```c++
 void CharacterController::_bind_methods()
 {
 	signal_binding<CharacterController, event::character_shoot>::add<godot::Object*>();
@@ -30,14 +30,14 @@ void CharacterController::_bind_methods()
 *For an example of custom bindings which ARE visible, check out the inspector node tab for Player.tscn's root node, which has the `position_changed` and `spawn_projectile` (`character.hpp`) custom bindings visible for demonstration purposes.* 
 
 3. (`character.hpp`) Define a method as `[[signal_slot]]` (signal_slot is just a custom attribute for ease of identification). This method is the one that "subscribes" or is "called back" by the signal.
-```
+```c++
     protected:
 		[[signal_slot]] void on_character_shoot();
 ```
 Don't forget to also implement it of course, with whatever the received signal should trigger.
 
 4. (`character.hpp`) Bind the member (callback) function to the godot engine, this makes it accessible from the engine (runnable from gdscript, attachable to signal bindings...)
-```
+```c++
 void CharacterController::_bind_methods()
 {
 	bind_member_function(Character, on_character_shoot);
@@ -46,7 +46,7 @@ void CharacterController::_bind_methods()
 *Might be neater to do this in the header file, but it's a source file example here.*
 
 5. (`character.cpp`) The following code binds a function to the previously defined signal binding. In godot you would select a node and method when double clicking the binding from the inspector. This is the same, but through code.
-```
+```c++
 _ready()
 {
 	signal<event::character_shoot>::connect<CharacterController> 
@@ -68,17 +68,18 @@ The `signal_callback` part receives two arguments, the first is the class for th
    this->emit_signal(event::character_shoot);
 ```
 
-
+# Transfering information through signals:
+This is also a "faster guide" if you wish to ignore all of the details above.
 It's actually possible to transfer information through signals:
 
 (`character.hpp`) The callback member function accepts a `godot::Vector2` and `double`:
-```
+```c++
 [[signal_slot]] void on_character_movement(godot::Vector2 movement_velocity,
 double delta_time);
 ```
 
 (`character.hpp`) Member function registration for the engine:
-```
+```c++
 static void _bind_methods()
 {
 	bind_member_function(Character, on_character_movement);
@@ -86,17 +87,17 @@ static void _bind_methods()
 ```
 
 (`character_controller.cpp`) Binding:
-```
+```c++
 signal_binding<CharacterController, event::character_move>::add<godot::Vector2, double>();
 ```
 
 (`character.cpp`) Signal connect and callback:
-```
+```c++
 signal<event::character_move>::connect<CharacterController>(m_character_controller) <=>
 	signal_callback(this, on_character_movement);
 ```
 
 (`player_controller.cpp`) Signal emit:
-```
+```c++
 this->emit_signal(event::character_move, velocity, delta_time);
 ```
