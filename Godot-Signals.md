@@ -72,31 +72,31 @@ this->emit_signal(event::character_shoot);
 This is also a "faster guide" if you wish to ignore all of the details above.
 It's actually possible to transfer information through signals:
 
-(`character.hpp`) The callback member function accepts a `godot::Vector2` and `double`:
+[character.hpp](https://github.com/vorlac/godot-roguelite/blob/2a7f03075993fe766dbca9dda115c53f7cfffaa5/src/entity/character/character.hpp#L52) The callback member function accepts a `godot::Vector2` and `double`:
 ```c++
 [[signal_slot]] void on_character_movement(godot::Vector2 movement_velocity, double delta_time);
 ```
 
-(`character.hpp`) Member function registration for the engine:
+[character.hpp](https://github.com/vorlac/godot-roguelite/blob/2a7f03075993fe766dbca9dda115c53f7cfffaa5/src/entity/character/character.hpp#L58) Member function registration for the engine:
 ```c++
 static void _bind_methods()
 {
-	bind_member_function(Character, on_character_movement);
+    bind_member_function(Character, on_character_movement);
 }
 ```
 
-(`character_controller.cpp`) Binding:
+[character_controller.cpp](https://github.com/vorlac/godot-roguelite/blob/2a7f03075993fe766dbca9dda115c53f7cfffaa5/src/entity/controller/character_controller.cpp#L55C52-L55C66) Binding:
 ```c++
 signal_binding<CharacterController, event::character_move>::add<godot::Vector2, double>();
 ```
 
-(`character.cpp`) Signal connect and callback:
+[character.cpp](https://github.com/vorlac/godot-roguelite/blob/2a7f03075993fe766dbca9dda115c53f7cfffaa5/src/entity/character/character.cpp#L51) Signal connect and callback:
 ```c++
 signal<event::character_move>::connect<CharacterController>(m_character_controller) <=>
 	signal_callback(this, on_character_movement);
 ```
 
-(`player_controller.cpp`) Signal emit:
+[player_controller.cpp]() Signal emit:
 ```c++
 this->emit_signal(event::character_move, velocity, delta_time);
 ```
