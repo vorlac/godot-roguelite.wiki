@@ -10,7 +10,7 @@ namespace event
 }
 ```
 
-2. (`character_controller.cpp`) The following code adds a signal binding. Basically the place where functions can be inserted for being called when the signal is emitted.
+2. [character_controller.cpp](https://github.com/vorlac/godot-roguelite/blob/2a7f03075993fe766dbca9dda115c53f7cfffaa5/src/entity/controller/character_controller.cpp#L57) The following code adds a signal binding. Basically the place where functions can be inserted for being called when the signal is emitted.
 ```c++
 void CharacterController::_bind_methods()
 {
@@ -29,14 +29,14 @@ void CharacterController::_bind_methods()
 
 *For an example of custom bindings which ARE visible, check out the inspector node tab for Player.tscn's root node, which has the `position_changed` and `spawn_projectile` (`character.hpp`) custom bindings visible for demonstration purposes.* 
 
-3. (`character.hpp`) Define a method as `[[signal_slot]]` (signal_slot is just a custom attribute for ease of identification). This method is the one that "subscribes" or is "called back" by the signal.
+3. [character.hpp](https://github.com/vorlac/godot-roguelite/blob/2a7f03075993fe766dbca9dda115c53f7cfffaa5/src/entity/character/character.hpp#L50) Define a method as `[[signal_slot]]` (signal_slot is just a custom attribute for ease of identification). This method is the one that "subscribes" or is "called back" by the signal.
 ```c++
 protected:
     [[signal_slot]] void on_character_shoot();
 ```
 Don't forget to also implement it of course, with whatever the received signal should trigger.
 
-4. (`character.hpp`) Bind the member (callback) function to the godot engine, this makes it accessible from the engine (runnable from gdscript, attachable to signal bindings...)
+4. [character.hpp](https://github.com/vorlac/godot-roguelite/blob/2a7f03075993fe766dbca9dda115c53f7cfffaa5/src/entity/character/character.hpp#L60) Bind the member (callback) function to the godot engine, this makes it accessible from the engine (runnable from gdscript, attachable to signal bindings...)
 ```c++
 void CharacterController::_bind_methods()
 {
@@ -45,7 +45,7 @@ void CharacterController::_bind_methods()
 ```
 *Might be neater to do this in the header file, but it's a source file example here.*
 
-5. (`character.cpp`) The following code binds a function to the previously defined signal binding. In godot you would select a node and method when double clicking the binding from the inspector. This is the same, but through code.
+5. [character.cpp](https://github.com/vorlac/godot-roguelite/blob/2a7f03075993fe766dbca9dda115c53f7cfffaa5/src/entity/character/character.cpp#L57) The following code binds a function to the previously defined signal binding. In godot you would select a node and method when double clicking the binding from the inspector. This is the same, but through code.
 ```c++
 _ready()
 {
@@ -63,7 +63,7 @@ In custom cases you are free to determine how you will reference the node with t
 
 The `signal_callback` part receives two arguments, the first is the class for the callback method (the method that will be called when the `emit_signal` function is called further on from `player_controller.cpp`), and the actual function name, in this case `on_character_shoot` which we defined in `character.cpp` on step 2 as `[[signal_slot]]`.
 
-6. (`player_controller.cpp`) You can now call `emit_signal`, This method has to be called from the same node where the binding for the signal being emitted was set in step 2. In this case the signal event is `event::character_move` and triggers all callbacks attached to the signal binding.
+6. [player_controller.cpp](https://github.com/vorlac/godot-roguelite/blob/2a7f03075993fe766dbca9dda115c53f7cfffaa5/src/entity/controller/player_controller.cpp#L17) You can now call `emit_signal`, This method has to be called from the same node where the binding for the signal being emitted was set in step 2. In this case the signal event is `event::character_move` and triggers all callbacks attached to the signal binding.
 ```
 this->emit_signal(event::character_shoot);
 ```
