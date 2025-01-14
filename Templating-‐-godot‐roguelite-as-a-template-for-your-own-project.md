@@ -1,3 +1,6 @@
+Installing [dependencies](https://github.com/vorlac/godot-roguelite/wiki#install-dependencies) is required before proceeding.
+- [Windows 10 dependencies guide](https://github.com/vorlac/godot-roguelite/wiki/Windows-10-%E2%80%90-How-to-install-all-of-the-required-dependencies)
+
 You may want to reference and or use all/some of the setups included in the godot-roguelite project for your own project, the following procedure should help you achieve this cleanly.
 
 For starters you may want to download the project for either referencing it and **generating** something similar from scratch, or **adapting** it:
