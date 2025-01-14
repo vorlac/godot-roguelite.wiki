@@ -18,7 +18,7 @@ You can also just clone the project itself using git/your version control softwa
 
 *The installation and use of Git Bash is recommended for quickly running git commands from a directory without having to run commands relatively or move to the adequate directory manually with the standard command prompt.*
 
-*The following process should be enough to get things working, but it's quite probable you could encounter issues with the 3 SUBMODULES which come with the roguelite pull, specially if you pull and duplicate or move the original roguelite folder somewhere else [read here](https://github.com/vorlac/godot-roguelite/wiki/Common-issues-troubleshooting#problem-with-submodules) for how to reset your submodules and get them properly setup*
+*The following process should be enough to get things working, but it's quite probable you could encounter issues with the 3 SUBMODULES which come with the roguelite pull, specially if you pull and duplicate or move the original roguelite folder somewhere else [read here](https://github.com/vorlac/godot-roguelite/wiki/Common-issues-troubleshooting#problem-with-submodules) for how to reset your submodules and get them properly setup if you have any trouble with them.*
 
 1. Follow the godot-roguelite root folder setup by having each directory and each file in from godot-roguelite root folder in your own root folder for your project.
 
