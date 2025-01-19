@@ -1,5 +1,7 @@
 ![Pasted image 20231028124059](https://github.com/vorlac/godot-roguelite/assets/24245302/80a0728c-67e8-45c7-bc21-e2683151c0a9)
 # orlac's godot-roguelite root folder structure
+## .git (hidden)
+This is the git repository folder which marks the entire root roguelite folder as a git repository targeted to the remote godot-roguelite repo.
 ## .clang-format
 This file defines a set of rules which are later applied by CMake with clang, through CMakeLists.txt in order to better format our translation units and also optimize them for building.
 ## .gitignore
