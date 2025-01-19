@@ -10,7 +10,7 @@ For starters you may want to download the project for either referencing it and 
 
 This approach will allow you to create your own cloned repository based on roguelite straight on github, you can then pull it.
 
-Alternatively you can simply download the project as a `.zip` file, you can later adapt,
+Alternatively you can simply download the project as a `.zip` file, you can later adapt (Not recommended for this guide!),
 
 ![image](https://github.com/vorlac/godot-roguelite/assets/24245302/3e00deed-bfed-4f3f-9027-292874172be3)
 
