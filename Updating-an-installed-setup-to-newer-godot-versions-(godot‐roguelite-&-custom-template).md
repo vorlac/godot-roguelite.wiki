@@ -5,12 +5,12 @@ In such cases you will have to update your local copy of `godot-roguelite` (if y
 This procedure should allow you to cleanly stay up to date on your side (pulling the new godot-roguelite commits alone may be insufficient to get your setup fully working properly on a newer godot version):
 
 1. Open `.gitmodules` and change/make sure that the `godot-cpp` & `godot-engine` `branch` versions point to the new godot version.
-2. (may already be applied in godot-roguelite) Go to the `extern\godot-engine` and `extern\godot-cpp` module url paths, which should be where their submodules where generated, and run for each directory (you can use gitbash to run git commands in each directory or just change directory in a console): 
+2. Go to the `extern\godot-engine` and `extern\godot-cpp` module url paths, which should be where their submodules where generated, and run for each directory (you can use gitbash to run git commands in each directory or just change directory in a console): 
 	1. `git checkout master`
 	2. `git pull`
-	3. `git checkout <NewBranchForVersionNumber>` eg: `git checkout 4.2`
+	3. `git checkout <NewBranchForVersionNumber>` eg: `git checkout 4.4`
 	4. `git pull`
-3. (may already be applied in godot-roguelite) Update compatibility-minimum to the new godot version in `.gdextension`
+3. Update compatibility-minimum to the new godot version in `.gdextension`
 5. Remove all contents in `extern\godot-engine\bin`, make sure they regenerate after step 5 since you need the compiled engine in that folder to be updated if you wish to continue opening it in debug mode from editor straight from visual studio (thanks to `\.vs\launch.vs.json`).
 5. In visual studio community: `Project > Delete cache and reconfigure`
 6. In visual studio community: `Build > Build gdextension`
