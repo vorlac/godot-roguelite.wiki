@@ -56,7 +56,7 @@ If you messed up, or think the submodules for your rogelite/roguelite templated 
 5. Remove contents of `.git\modules\extern`
 6. Make sure you have the vcpkg submodule set up, to do this: 
    
-   If you've created a template and pulled it, or downloaded the project `.zip` file the roguelite submodules may have been preserved.
+   If you've created a template and pulled it, or downloaded directly pulled the project, the roguelite submodules may have been preserved.
 
    You can confirm any existing [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules) using `git submodule status`. If no submodules are 
    setup, run the command in this step and step 4:
