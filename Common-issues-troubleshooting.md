@@ -64,10 +64,10 @@ If you messed up, or think the submodules for your rogelite/roguelite templated 
    From any folder in your repo run: `git submodule add https://github.com/microsoft/vcpkg extern/vcpkg`
 7. Make sure you have the godot-cpp and godot submodules set up, to do this: 
 
-   From any folder in your repo run: `git submodule add -b 4.3 https://github.com/godotengine/godot-cpp extern/godot-cpp`
+   From any folder in your repo run: `git submodule add -b 4.4 https://github.com/godotengine/godot-cpp extern/godot-cpp`
    
-   and: `git submodule add -b 4.3 https://github.com/godotengine/godot extern/godot-engine`
+   and: `git submodule add -b 4.4 https://github.com/godotengine/godot extern/godot-engine`
 
-   Note: version 4.3 is just an example, make sure you use Godot version your project requires.
+   Note: version 4.4 is just an example, make sure you use Godot version your project requires.
 
 8. Make sure your `.gitmodules` file only has the 3 entries for your 3 previously added submodules (for ease you can just assert the contents of the file are the same as [here](https://github.com/vorlac/godot-roguelite/blob/main/.gitmodules))
