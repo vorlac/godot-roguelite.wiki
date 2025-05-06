@@ -17,7 +17,6 @@ void CharacterController::_bind_methods()
     signal_binding<CharacterController, event::character_shoot>::add<godot::Object*>();
 }	
 ```
-*Might be neater to do this in the header file, but it's a source file example here.*
 
 `<CharacterController,` is the name of the node class which we will add the binding to.
 
@@ -43,7 +42,6 @@ void CharacterController::_bind_methods()
     bind_member_function(Character, on_character_shoot);
 }	
 ```
-*Might be neater to do this in the header file, but it's a source file example here.*
 
 5. [character.cpp](https://github.com/vorlac/godot-roguelite/blob/2a7f03075993fe766dbca9dda115c53f7cfffaa5/src/entity/character/character.cpp#L57) The following code binds a function to the previously defined signal binding. In godot you would select a node and method when double clicking the binding from the inspector. This is the same, but through code.
 ```c++
