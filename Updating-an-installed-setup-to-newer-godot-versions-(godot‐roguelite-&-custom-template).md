@@ -1,4 +1,4 @@
-Eventually it may occur that godot updates, (roguelite should soon after, but if it doesn't, you can PR an update yourself). 
+Eventually it may occur that godot updates, (roguelite should soon after, but if it doesn't, check the branches, there may already be an unmerged version for your newer godot version, or you can PR an update yourself with the following instructions). 
 
 In such cases you will have to update your local copy of `godot-roguelite` (if you pulled commits that update the godot version) or custom [templated setup](https://github.com/vorlac/godot-roguelite/wiki/Templating-%E2%80%90-godot%E2%80%90roguelite-as-a-template-for-your-own-project). 
 
