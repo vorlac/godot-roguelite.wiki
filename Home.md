@@ -4,7 +4,7 @@ This gdextension project supports linux and windows. The linux development envir
 # In-depth setup topics:
 [Windows 10 - How to install all of the required dependencies](https://github.com/vorlac/godot-roguelite/wiki/Windows-10-%E2%80%90-How-to-install-all-of-the-required-dependencies)
 
-[Visual Studio Community - Building the gdextension](https://github.com/vorlac/godot-roguelite/wiki/Visual-Studio-Community-%E2%80%90-Building-the-gdextension)
+[Visual Studio Community - Building the gdextension [Windows]](https://github.com/vorlac/godot-roguelite/wiki/Visual-Studio-Community-%E2%80%90-Building-the-gdextension-%5BWindows%5D)
 
 [Visual Studio Community - Running and debugging](https://github.com/vorlac/godot-roguelite/wiki/Visual-Studio-Community-%E2%80%90-Running-and-debugging)
 
