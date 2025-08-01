@@ -5,7 +5,7 @@ https://github.com/vorlac/godot-roguelite/wiki/#install-dependencies
 
 - GCC & GDB: Can be installed through App Center. First GCC result includes both.
 - LLVM & LLDB: Can be installed through App Center. First LLVM-AIO result includes both.
-- Clang: Can be installed through App Center. First Clang result.
+- Clang: `sudo apt install clang`
 - Cmake: Can be installed through App Center. First CMake result.
 - VCPKG seems to have a curl dependency it can't find on Ubuntu:
        sudo apt-get install curl zip unzip tar
