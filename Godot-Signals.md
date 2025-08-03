@@ -85,7 +85,10 @@ static void _bind_methods()
 
 [character_controller.cpp](https://github.com/vorlac/godot-roguelite/blob/2a7f03075993fe766dbca9dda115c53f7cfffaa5/src/entity/controller/character_controller.cpp#L55C52-L55C66) Binding:
 ```c++
-signal_binding<CharacterController, event::character_move>::add<godot::Vector2, double>();
+void CharacterController::_bind_methods()
+{
+    signal_binding<CharacterController, event::character_move>::add<godot::Vector2, double>();
+}
 ```
 
 [character.cpp](https://github.com/vorlac/godot-roguelite/blob/2a7f03075993fe766dbca9dda115c53f7cfffaa5/src/entity/character/character.cpp#L51) Signal connect and callback:
