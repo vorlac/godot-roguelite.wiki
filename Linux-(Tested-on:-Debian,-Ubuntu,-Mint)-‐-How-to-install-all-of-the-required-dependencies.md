@@ -14,7 +14,7 @@ This section is a WIP.
 - SCons: If you're having trouble to install pip just to install scons, just use `sudo apt install scons`
 - Ninja: `sudo apt install ninja-build`
 
-# Dependencies for Visual Studio Code
+# Dependencies for opening this project in Visual Studio Code
 
 Install visual studio code.
 You will probably be automatically prompted to install the following extensions, if so, click accept, else you'll have to find the following ones:
