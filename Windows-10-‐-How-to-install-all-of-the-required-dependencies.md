@@ -19,7 +19,7 @@ also autoinstalls CLANG https://clang.llvm.org/ `clang --version`
 - Download Python from here: https://www.python.org/downloads/ (make sure you check the environment variable toggle and also install pip) `python --version` (environment variable application and command functionality may require restarting windows)
 - Run in cmd: `pip install scons` `scons --version`
 
-# godot-roguelite visual studio community addon dependencies
+# Dependencies for opening this project with Visual Studio Community
 
 Install any recent version of visual studio community, which will also provide you with "visual studio installer", run it and click the "Modify" button for your your version (eg VSC 2022).
 
