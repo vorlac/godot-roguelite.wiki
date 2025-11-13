@@ -13,3 +13,12 @@ This section is a WIP.
 - Python: is already installed on Ubuntu and likely unnecessary to get roguelite working.
 - SCons: If you're having trouble to install pip just to install scons, just use `sudo apt install scons`
 - Ninja: `sudo apt install ninja-build`
+
+# Dependencies for Visual Studio Code
+
+Install visual studio code.
+You will probably be automatically prompted to install the following extensions, if so, click accept, else you'll have to find the following ones:
+
+- MSVC C++ (C/C++ extension)
+- C++ CMake tools for windows
+- Clang build tools
