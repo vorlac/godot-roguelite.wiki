@@ -7,7 +7,7 @@ This section is a WIP.
 - GCC & GDB: Can be installed through App Center - Software Manager. First GCC result may include both.
 - LLVM & LLDB: Can be installed through App Center - Software Manager. First LLVM-AIO result includes both, if not found, install each separately.
 - Clang: `sudo apt install clang`
-- Cmake: Can be installed through App Center. First CMake result.
+- Cmake: Can be installed through App Center - Software Manager. First CMake result.
 - VCPKG: `sudp apt install vcpkg` 
     seems to have a curl dependency it can't find on Ubuntu: `sudo apt-get install curl zip unzip tar`
 - Python: is already installed on Ubuntu and likely unnecessary to get roguelite working.
