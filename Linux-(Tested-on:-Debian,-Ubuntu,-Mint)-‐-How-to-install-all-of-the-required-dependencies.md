@@ -21,3 +21,11 @@ You will probably be automatically prompted to install the following extensions,
 - MSVC C++ (C/C++ extension)
 - C++ CMake tools for windows
 - Clang build tools
+
+# First CMake run on visual studio
+Once you are done with all of the dependencies:
+
+Open Godot-Roguelite with Visual Studio Code as a folder.
+The CMake script included in the project may run automatically, wait until it finishes or run it manually (`Shift + Alt + P`: Then search for CMake: Delete cache and reconfigure.).
+
+Then you can run your first gdextension .dll build: `Shift + Alt + B`: CMake build.
