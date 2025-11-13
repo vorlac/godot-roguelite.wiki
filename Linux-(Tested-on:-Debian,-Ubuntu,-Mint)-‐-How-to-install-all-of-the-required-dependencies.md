@@ -2,7 +2,6 @@ Notes based on:
 https://github.com/vorlac/godot-roguelite/wiki/#install-dependencies
 
 # godot-roguelite dependencies:
-This section is a WIP.
 
 - GCC & GDB: Can be installed through App Center - Software Manager. First GCC result may include both.
 - LLVM & LLDB: Can be installed through App Center - Software Manager. First LLVM-AIO result includes both, if not found, install each separately.
