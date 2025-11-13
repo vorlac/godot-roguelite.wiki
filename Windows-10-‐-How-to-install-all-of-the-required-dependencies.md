@@ -31,7 +31,7 @@ Find and install the following components from either the Workloads tab, or on t
 
 and then click "Modify" again to install these addons to your VS version.
 
-# First CMake run on visual studio
+# First CMake run on Visual Studio
 Once you are done with all of the dependencies:
 
 Open Godot-Roguelite with Visual Studio 2022 Comunity as a folder.
