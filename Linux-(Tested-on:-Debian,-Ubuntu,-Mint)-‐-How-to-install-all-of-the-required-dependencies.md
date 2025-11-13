@@ -22,7 +22,7 @@ You will probably be automatically prompted to install the following extensions,
 - C++ CMake tools for windows
 - Clang build tools
 
-# First CMake run on visual studio
+# First CMake run on Visual Studio
 Once you are done with all of the dependencies:
 
 Open Godot-Roguelite with Visual Studio Code as a folder.
