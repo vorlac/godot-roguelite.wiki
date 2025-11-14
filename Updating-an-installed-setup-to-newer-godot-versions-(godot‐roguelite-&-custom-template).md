@@ -12,6 +12,6 @@ This procedure should allow you to cleanly stay up to date on your side (pulling
 	4. `git pull`
 3. Update compatibility-minimum to the new godot version in `.gdextension`
 5. Remove all contents in `extern\godot-engine\bin`, make sure they regenerate after step 5 since you need the compiled engine in that folder to be updated if you wish to continue opening it in debug mode from editor straight from visual studio (thanks to `\.vs\launch.vs.json`).
-5. In visual studio community: `Project > Delete cache and reconfigure`
-6. In visual studio community: `Build > Build gdextension`
+5. In visual studio community: `Project > Delete cache and reconfigure`, for visual studio code `Cntrl + Alt + P` then `CMake: Delete cache and reconfigure`
+6. In visual studio community: `Build > Build gdextension`, for visual studio code `Cntrl + Alt + B` then `CMake: Build`
 7. Open the godot project once with the new godot engine editor. You can do this manually opening godot or just running the visual studio community debugger in (editor) mode.
