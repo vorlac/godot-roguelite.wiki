@@ -1,4 +1,4 @@
-Notes based on:
+In depth notes based on:
 https://github.com/vorlac/godot-roguelite/wiki/#install-dependencies
 
 # godot-roguelite dependencies:
