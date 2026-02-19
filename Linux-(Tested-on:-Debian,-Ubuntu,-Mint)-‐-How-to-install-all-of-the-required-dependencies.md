@@ -9,7 +9,7 @@ https://github.com/vorlac/godot-roguelite/wiki/#install-dependencies
 - Cmake: Can be installed through App Center - Software Manager. First CMake result.
 - VCPKG: `sudo apt install vcpkg` 
     seems to have a curl dependency it can't find on Ubuntu: `sudo apt-get install curl zip unzip tar`
-- Python: is already installed on Ubuntu and likely unnecessary to get roguelite working.
+- Python: is already installed on many Linux distros and likely unnecessary to get roguelite working.
 - SCons: If you're having trouble to install pip just to install scons, just use `sudo apt install scons`
 - Ninja: `sudo apt install ninja-build`
 
