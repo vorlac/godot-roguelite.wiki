@@ -11,6 +11,9 @@ https://github.com/vorlac/godot-roguelite/wiki/#install-dependencies
 - SCons: Just use `sudo dnf install scons`
 - Ninja: `sudo dnf install ninja-build`
 
+You may also require installing a c++ runtime library for godot engine to build properly:
+`sudo dnf install -y libstdc++-static`
+
 # Dependencies for opening this project in Visual Studio Code
 
 Install visual studio code.
